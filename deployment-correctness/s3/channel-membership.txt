@@ -1,0 +1,19 @@
+========== docker exec peer0.org1.fno-s3.com peer channel list ==========
+2026-12-23 13:28:34.964 UTC 0001 INFO [channelCmd] InitCmdFactory -> Endorser and orderer connections initialized
+Channels peers has joined: 
+channel1
+channel2
+channel3
+
+========== docker exec peer0.org2.fno-s3.com peer channel list ==========
+2026-12-23 13:28:35.273 UTC 0001 INFO [channelCmd] InitCmdFactory -> Endorser and orderer connections initialized
+Channels peers has joined: 
+channel1
+channel2
+channel3
+
+========== docker exec peer0.org3.fno-s3.com peer channel list ==========
+2026-12-23 13:28:35.603 UTC 0001 INFO [channelCmd] InitCmdFactory -> Endorser and orderer connections initialized
+Channels peers has joined: 
+channel3
+

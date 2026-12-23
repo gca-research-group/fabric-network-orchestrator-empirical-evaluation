@@ -26,3 +26,6 @@ Scenario `s5` additionally contains:
 - `*-invoke.txt` and `*-query.txt`: commands and successful transaction or query outputs for the Asset, Product, and PrivateAgreement chaincodes.
 
 The captured artifacts show that FNO instantiated the requested network topologies. Scenario `s5` additionally demonstrates successful ledger writes and reads for a regular chaincode, a chaincode with an endorsement policy, and a chaincode using private data.
+
+
+Running containers: `docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}"`

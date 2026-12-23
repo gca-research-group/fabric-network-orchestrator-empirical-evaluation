@@ -1,372 +1,485 @@
-2026-09-21T19:50:17.840837433Z [info] 2026-09-21T19:50:17.840697Z nonode@nohost <0.218.0> -------- Preflight check: Checking For Monsters
-2026-09-21T19:50:17.840866341Z 
-2026-09-21T19:50:17.841631579Z [info] 2026-09-21T19:50:17.841548Z nonode@nohost <0.218.0> -------- Preflight check: Asserting Admin Account
-2026-09-21T19:50:17.841636385Z 
-2026-09-21T19:50:17.843255724Z [info] 2026-09-21T19:50:17.843171Z nonode@nohost <0.218.0> -------- Apache CouchDB 3.5.2 is starting.
-2026-09-21T19:50:17.843260154Z 
-2026-09-21T19:50:17.843294595Z [info] 2026-09-21T19:50:17.843210Z nonode@nohost <0.219.0> -------- Starting couch_sup
-2026-09-21T19:50:17.880025806Z [info] 2026-09-21T19:50:17.879882Z nonode@nohost <0.218.0> -------- Apache CouchDB has started. Time to relax.
-2026-09-21T19:50:17.880046996Z 
-2026-09-21T19:50:17.883807123Z [info] 2026-09-21T19:50:17.883706Z nonode@nohost <0.312.0> -------- rexi_server : started servers
-2026-09-21T19:50:17.884671589Z [info] 2026-09-21T19:50:17.884554Z nonode@nohost <0.316.0> -------- rexi_buffer : started servers
-2026-09-21T19:50:17.927570945Z [warning] 2026-09-21T19:50:17.927405Z nonode@nohost <0.324.0> -------- creating missing database: _nodes
-2026-09-21T19:50:17.927594311Z [info] 2026-09-21T19:50:17.927405Z nonode@nohost <0.325.0> -------- open_result error {not_found,no_db_file} for _nodes
-2026-09-21T19:50:17.981086847Z [warning] 2026-09-21T19:50:17.980895Z nonode@nohost <0.337.0> -------- creating missing database: _dbs
-2026-09-21T19:50:17.981106101Z [info] 2026-09-21T19:50:17.980933Z nonode@nohost <0.339.0> -------- open_result error {not_found,no_db_file} for _dbs
-2026-09-21T19:50:17.984814382Z [notice] 2026-09-21T19:50:17.984619Z nonode@nohost <0.118.0> -------- config: [admins] admin set to '****' for reason nil
-2026-09-21T19:50:18.004101240Z [notice] 2026-09-21T19:50:18.003924Z nonode@nohost <0.360.0> -------- mem3_reshard start init()
-2026-09-21T19:50:18.004130014Z [notice] 2026-09-21T19:50:18.003964Z nonode@nohost <0.361.0> -------- mem3_reshard db monitor <0.361.0> starting
-2026-09-21T19:50:18.005345151Z [notice] 2026-09-21T19:50:18.005215Z nonode@nohost <0.360.0> -------- mem3_reshard starting reloading jobs
-2026-09-21T19:50:18.005363713Z [notice] 2026-09-21T19:50:18.005255Z nonode@nohost <0.360.0> -------- mem3_reshard finished reloading jobs
-2026-09-21T19:50:18.019663229Z [info] 2026-09-21T19:50:18.019514Z nonode@nohost <0.367.0> -------- Apache CouchDB has started. Time to relax.
-2026-09-21T19:50:18.019686451Z 
-2026-09-21T19:50:18.019689262Z [info] 2026-09-21T19:50:18.019553Z nonode@nohost <0.367.0> -------- Apache CouchDB has started on http://any:5984/
-2026-09-21T19:50:18.020478612Z [notice] 2026-09-21T19:50:18.020387Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
-2026-09-21T19:50:18.020635172Z [error] 2026-09-21T19:50:18.020495Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
-2026-09-21T19:50:18.020657428Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T19:50:18.020663499Z 
-2026-09-21T19:50:18.020695865Z [error] 2026-09-21T19:50:18.020537Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
-2026-09-21T19:50:18.020699172Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T19:50:18.020703178Z 
-2026-09-21T19:50:18.055426705Z [info] 2026-09-21T19:50:18.055283Z nonode@nohost <0.427.0> -------- couch_replicator_utils : loaded 150 os ca certificates
-2026-09-21T19:50:18.066485500Z [notice] 2026-09-21T19:50:18.066330Z nonode@nohost <0.450.0> -------- Missing system database _users
-2026-09-21T19:50:22.635118949Z [notice] 2026-09-21T19:50:22.634939Z nonode@nohost <0.118.0> -------- config: [couchdb] uuid set to acc060edc757184f5f255ca28e703c47 for reason nil
-2026-09-21T19:50:22.641203535Z [notice] 2026-09-21T19:50:22.641098Z nonode@nohost <0.579.0> 6b8a5d88c5 localhost:5984 127.0.0.1 admin GET / 200 ok 123
-2026-09-21T19:50:23.021281864Z [notice] 2026-09-21T19:50:23.020975Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
-2026-09-21T19:50:23.021370978Z [error] 2026-09-21T19:50:23.021142Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
-2026-09-21T19:50:23.021381452Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T19:50:23.021385728Z 
-2026-09-21T19:50:23.021441040Z [error] 2026-09-21T19:50:23.021223Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
-2026-09-21T19:50:23.021451520Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T19:50:23.021461794Z 
-2026-09-21T19:50:23.062525465Z [notice] 2026-09-21T19:50:23.062365Z nonode@nohost <0.435.0> -------- Started replicator db changes listener <0.614.0>
-2026-09-21T19:50:23.847592723Z [notice] 2026-09-21T19:50:23.847461Z nonode@nohost <0.580.0> aa54ddee2f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET / 200 ok 0
-2026-09-21T19:50:23.849511114Z [notice] 2026-09-21T19:50:23.849407Z nonode@nohost <0.580.0> 096642066f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_users 404 ok 2
-2026-09-21T19:50:23.855763554Z [error] 2026-09-21T19:50:23.855606Z nonode@nohost <0.580.0> 9ecbaded34 Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:50:23.905078148Z [notice] 2026-09-21T19:50:23.904860Z nonode@nohost <0.580.0> 9ecbaded34 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_users 201 ok 55
-2026-09-21T19:50:23.907969940Z [notice] 2026-09-21T19:50:23.907826Z nonode@nohost <0.580.0> 3d353c4b61 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_replicator 404 ok 3
-2026-09-21T19:50:23.908663778Z [error] 2026-09-21T19:50:23.908556Z nonode@nohost <0.580.0> 637c9d1563 Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:50:23.944965377Z [notice] 2026-09-21T19:50:23.944717Z nonode@nohost <0.580.0> 637c9d1563 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_replicator 201 ok 37
-2026-09-21T19:50:23.961984626Z [notice] 2026-09-21T19:50:23.961824Z nonode@nohost <0.581.0> 2e9041494b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_replicator/_security 200 ok 16
-2026-09-21T19:50:23.970338444Z [notice] 2026-09-21T19:50:23.970191Z nonode@nohost <0.580.0> 8314d949fe couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_all_dbs 200 ok 8
-2026-09-21T19:50:23.970934988Z [notice] 2026-09-21T19:50:23.970822Z nonode@nohost <0.580.0> 1fa38403f2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /fabric__internal 404 ok 0
-2026-09-21T19:50:23.971527572Z [error] 2026-09-21T19:50:23.971426Z nonode@nohost <0.580.0> ec28b5f598 Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:50:24.001145798Z [notice] 2026-09-21T19:50:24.000962Z nonode@nohost <0.580.0> ec28b5f598 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal 201 ok 30
-2026-09-21T19:50:24.015068622Z [notice] 2026-09-21T19:50:24.014916Z nonode@nohost <0.581.0> 8c6a1f0fce couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal/_security 200 ok 14
-2026-09-21T19:50:24.015841527Z [notice] 2026-09-21T19:50:24.015708Z nonode@nohost <0.580.0> d9d6fd5419 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /fabric__internal/dataformatVersion?attachments=true 404 ok 1
-2026-09-21T19:50:24.031840606Z [notice] 2026-09-21T19:50:24.031660Z nonode@nohost <0.580.0> 5643d4434d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal/dataformatVersion 201 ok 16
-2026-09-21T19:50:27.684098532Z [notice] 2026-09-21T19:50:27.683982Z nonode@nohost <0.758.0> 0b93534c2a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:32.721631130Z [notice] 2026-09-21T19:50:32.721513Z nonode@nohost <0.892.0> 6945bc98f1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:32.884168075Z [info] 2026-09-21T19:50:32.883982Z nonode@nohost <0.312.0> -------- rexi_server : cluster stable
-2026-09-21T19:50:32.884194263Z [info] 2026-09-21T19:50:32.883984Z nonode@nohost <0.316.0> -------- rexi_buffer : cluster stable
-2026-09-21T19:50:35.664597026Z [notice] 2026-09-21T19:50:35.664455Z nonode@nohost <0.580.0> ae5cc6b8f9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_ 404 ok 1
-2026-09-21T19:50:35.665163428Z [error] 2026-09-21T19:50:35.665059Z nonode@nohost <0.580.0> 1671f6637e Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:50:35.698600563Z [notice] 2026-09-21T19:50:35.698375Z nonode@nohost <0.580.0> 1671f6637e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_ 201 ok 34
-2026-09-21T19:50:35.712930894Z [notice] 2026-09-21T19:50:35.712794Z nonode@nohost <0.581.0> aa8334b21c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/_security 200 ok 14
-2026-09-21T19:50:35.713661276Z [notice] 2026-09-21T19:50:35.713566Z nonode@nohost <0.580.0> 4278c42836 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 1
-2026-09-21T19:50:35.714261507Z [notice] 2026-09-21T19:50:35.714170Z nonode@nohost <0.580.0> 5ad62b4877 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 404 ok 0
-2026-09-21T19:50:35.727431019Z [notice] 2026-09-21T19:50:35.727302Z nonode@nohost <0.580.0> 0b85cd72f3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
-2026-09-21T19:50:35.728377618Z [notice] 2026-09-21T19:50:35.728262Z nonode@nohost <0.580.0> 0814b6e939 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:50:35.741813930Z [notice] 2026-09-21T19:50:35.741671Z nonode@nohost <0.580.0> 8b002ece43 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
-2026-09-21T19:50:35.742405486Z [notice] 2026-09-21T19:50:35.742320Z nonode@nohost <0.580.0> b5e1a4b6a2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle 404 ok 0
-2026-09-21T19:50:35.742888352Z [error] 2026-09-21T19:50:35.742796Z nonode@nohost <0.580.0> c9738dec2b Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:50:35.775156501Z [notice] 2026-09-21T19:50:35.774876Z nonode@nohost <0.580.0> c9738dec2b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle 201 ok 32
-2026-09-21T19:50:35.790239581Z [notice] 2026-09-21T19:50:35.789830Z nonode@nohost <0.581.0> b73f8225e6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle/_security 200 ok 15
-2026-09-21T19:50:35.791635433Z [notice] 2026-09-21T19:50:35.791530Z nonode@nohost <0.580.0> 789ca073a4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/_all_docs?attachments=true&endkey=%22namespaces%2Fmetadata%2F%7F%22&include_docs=true&inclusive_end=false&limit=1001&startkey=%22namespaces%2Fmetadata%2F%22 200 ok 1
-2026-09-21T19:50:35.824098021Z [notice] 2026-09-21T19:50:35.823923Z nonode@nohost <0.580.0> 63f14f0b41 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:50:35.836471502Z [notice] 2026-09-21T19:50:35.836312Z nonode@nohost <0.580.0> 2688077711 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 12
-2026-09-21T19:50:35.837218331Z [notice] 2026-09-21T19:50:35.837125Z nonode@nohost <0.580.0> 54fb729d66 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_ 200 ok 1
-2026-09-21T19:50:35.850025055Z [notice] 2026-09-21T19:50:35.849889Z nonode@nohost <0.580.0> 501180a6bb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/_security 200 ok 13
-2026-09-21T19:50:35.851837213Z [notice] 2026-09-21T19:50:35.851694Z nonode@nohost <0.580.0> ec48a50fd0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:50:35.866725582Z [notice] 2026-09-21T19:50:35.866543Z nonode@nohost <0.580.0> aaa498902e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_/_bulk_docs 201 ok 14
-2026-09-21T19:50:35.867451911Z [notice] 2026-09-21T19:50:35.867358Z nonode@nohost <0.580.0> 8577f66b06 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 1
-2026-09-21T19:50:35.879117762Z [notice] 2026-09-21T19:50:35.878962Z nonode@nohost <0.580.0> 8014cf1d3a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 11
-2026-09-21T19:50:35.892722030Z [notice] 2026-09-21T19:50:35.892573Z nonode@nohost <0.580.0> 1530dcdc1e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/CHANNEL_CONFIG_ENV_BYTES?attachments=true 200 ok 2
-2026-09-21T19:50:37.765274514Z [notice] 2026-09-21T19:50:37.764992Z nonode@nohost <0.1159.0> e3067abf34 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:42.803568283Z [notice] 2026-09-21T19:50:42.803465Z nonode@nohost <0.1257.0> 55a27d2076 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:47.843707668Z [notice] 2026-09-21T19:50:47.843588Z nonode@nohost <0.1325.0> 4a71e1bca3 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:52.905216040Z [notice] 2026-09-21T19:50:52.904851Z nonode@nohost <0.1422.0> e6f11695d1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:50:57.972139735Z [notice] 2026-09-21T19:50:57.970423Z nonode@nohost <0.1491.0> 3876856c68 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:03.014616487Z [notice] 2026-09-21T19:51:03.014489Z nonode@nohost <0.1598.0> 84d88dc86f localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:08.052511241Z [notice] 2026-09-21T19:51:08.052375Z nonode@nohost <0.1692.0> 6e76d0e2ce localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:13.092546047Z [notice] 2026-09-21T19:51:13.092426Z nonode@nohost <0.1763.0> ea8db131ba localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:51:18.161470272Z [notice] 2026-09-21T19:51:18.161255Z nonode@nohost <0.1857.0> 6bf3f06e2a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:23.209353262Z [notice] 2026-09-21T19:51:23.209236Z nonode@nohost <0.1928.0> 44bc7efc17 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:28.249308900Z [notice] 2026-09-21T19:51:28.249042Z nonode@nohost <0.2022.0> 58c5de360a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:33.300596816Z [notice] 2026-09-21T19:51:33.300467Z nonode@nohost <0.2102.0> c5c2fc827e localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:51:38.379144893Z [notice] 2026-09-21T19:51:38.378715Z nonode@nohost <0.2196.0> 0ae90523fd localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:43.485111995Z [notice] 2026-09-21T19:51:43.484063Z nonode@nohost <0.2267.0> e12fc43ecd localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:48.536308488Z [notice] 2026-09-21T19:51:48.536164Z nonode@nohost <0.2366.0> 9868f2d3c4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:53.582417023Z [notice] 2026-09-21T19:51:53.582293Z nonode@nohost <0.2437.0> dfa8715e0f localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:51:58.622941364Z [notice] 2026-09-21T19:51:58.622844Z nonode@nohost <0.2531.0> a2de4e78ae localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:03.707262343Z [notice] 2026-09-21T19:52:03.705529Z nonode@nohost <0.2602.0> 68454d3aa6 localhost:5984 127.0.0.1 admin GET / 200 ok 2
-2026-09-21T19:52:08.770193279Z [notice] 2026-09-21T19:52:08.769751Z nonode@nohost <0.2696.0> f2e6d1318f localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:13.819764563Z [notice] 2026-09-21T19:52:13.819657Z nonode@nohost <0.2767.0> 1709ec9181 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:18.859653535Z [notice] 2026-09-21T19:52:18.859548Z nonode@nohost <0.2861.0> 7c274dbf65 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:52:23.944239412Z [notice] 2026-09-21T19:52:23.942311Z nonode@nohost <0.2933.0> 24631ab1bd localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:29.016736388Z [notice] 2026-09-21T19:52:29.016547Z nonode@nohost <0.3027.0> f9ecb4a48d localhost:5984 127.0.0.1 admin GET / 200 ok 2
-2026-09-21T19:52:34.064066125Z [notice] 2026-09-21T19:52:34.063944Z nonode@nohost <0.3103.0> 12fb40cdfd localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:39.106611356Z [notice] 2026-09-21T19:52:39.106487Z nonode@nohost <0.3196.0> dfcb467554 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:44.149435755Z [notice] 2026-09-21T19:52:44.149271Z nonode@nohost <0.3286.0> 225650a834 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:49.225637593Z [notice] 2026-09-21T19:52:49.225401Z nonode@nohost <0.3361.0> 91c11d89eb localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:54.283996625Z [notice] 2026-09-21T19:52:54.282194Z nonode@nohost <0.3451.0> 5e5fd3c24b localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:52:59.325965039Z [notice] 2026-09-21T19:52:59.325828Z nonode@nohost <0.3526.0> 1506937151 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:04.362813694Z [notice] 2026-09-21T19:53:04.362698Z nonode@nohost <0.3616.0> 5c75660e25 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:09.443038659Z [notice] 2026-09-21T19:53:09.441468Z nonode@nohost <0.3691.0> 43c204d028 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:14.512359941Z [notice] 2026-09-21T19:53:14.511434Z nonode@nohost <0.3781.0> ca3f6fc103 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:19.556928202Z [notice] 2026-09-21T19:53:19.556824Z nonode@nohost <0.3856.0> c5bf0c260d localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:53:24.594975757Z [notice] 2026-09-21T19:53:24.594869Z nonode@nohost <0.3953.0> 678c316bb8 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:53:29.666413138Z [notice] 2026-09-21T19:53:29.665662Z nonode@nohost <0.4028.0> 72d813f5e8 localhost:5984 127.0.0.1 admin GET / 200 ok 2
-2026-09-21T19:53:34.756432774Z [notice] 2026-09-21T19:53:34.756238Z nonode@nohost <0.4122.0> 667cbd1df5 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:39.828872635Z [notice] 2026-09-21T19:53:39.828400Z nonode@nohost <0.4197.0> 6b073091e6 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:44.876501748Z [notice] 2026-09-21T19:53:44.876366Z nonode@nohost <0.4287.0> 0eb6a1f27c localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:53:49.923302177Z [notice] 2026-09-21T19:53:49.923203Z nonode@nohost <0.4362.0> 764fe85545 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:53:54.989996134Z [notice] 2026-09-21T19:53:54.987641Z nonode@nohost <0.4452.0> d286d329a9 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:00.062065236Z [notice] 2026-09-21T19:54:00.061811Z nonode@nohost <0.4527.0> 2df7d4e023 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:05.109754018Z [notice] 2026-09-21T19:54:05.109596Z nonode@nohost <0.4617.0> 19597c500a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:10.149271775Z [notice] 2026-09-21T19:54:10.149123Z nonode@nohost <0.4706.0> 58e719bde4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:13.282954095Z [notice] 2026-09-21T19:54:13.282791Z nonode@nohost <0.4751.0> 7c9900ecd5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:54:13.310216213Z [notice] 2026-09-21T19:54:13.309874Z nonode@nohost <0.4751.0> 60111c9350 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 27
-2026-09-21T19:54:13.310781833Z [notice] 2026-09-21T19:54:13.310668Z nonode@nohost <0.4751.0> 98e7d783ff couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc 404 ok 1
-2026-09-21T19:54:13.311456846Z [error] 2026-09-21T19:54:13.311364Z nonode@nohost <0.4751.0> bba7341aff Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:54:13.378596093Z [notice] 2026-09-21T19:54:13.378421Z nonode@nohost <0.4751.0> bba7341aff couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_lscc 201 ok 68
-2026-09-21T19:54:13.405631427Z [notice] 2026-09-21T19:54:13.405187Z nonode@nohost <0.4752.0> 4362137600 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_lscc/_security 200 ok 26
-2026-09-21T19:54:13.407279450Z [notice] 2026-09-21T19:54:13.406535Z nonode@nohost <0.4751.0> 57016a584e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:54:13.421559016Z [notice] 2026-09-21T19:54:13.421368Z nonode@nohost <0.4751.0> dd8cd25304 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 14
-2026-09-21T19:54:13.422313161Z [notice] 2026-09-21T19:54:13.422213Z nonode@nohost <0.4751.0> 5302c3ce2a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p 404 ok 0
-2026-09-21T19:54:13.422881737Z [error] 2026-09-21T19:54:13.422795Z nonode@nohost <0.4751.0> a1a340c163 Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:54:13.483137538Z [notice] 2026-09-21T19:54:13.482938Z nonode@nohost <0.4751.0> a1a340c163 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p 201 ok 61
-2026-09-21T19:54:13.508550337Z [notice] 2026-09-21T19:54:13.508365Z nonode@nohost <0.4752.0> 3aa3717044 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_security 200 ok 25
-2026-09-21T19:54:13.509943627Z [notice] 2026-09-21T19:54:13.509813Z nonode@nohost <0.4751.0> 0cab366848 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:13.509983130Z [notice] 2026-09-21T19:54:13.509838Z nonode@nohost <0.4752.0> 97821bad30 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:13.510470645Z [notice] 2026-09-21T19:54:13.510381Z nonode@nohost <0.4753.0> 00452edbb7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:13.544461470Z [notice] 2026-09-21T19:54:13.544314Z nonode@nohost <0.4753.0> a076d9a8af couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:13.568588332Z [notice] 2026-09-21T19:54:13.568303Z nonode@nohost <0.4753.0> 811e56dab2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 24
-2026-09-21T19:54:13.569565571Z [notice] 2026-09-21T19:54:13.569410Z nonode@nohost <0.4753.0> bb58a0f107 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:13.590133277Z [notice] 2026-09-21T19:54:13.589909Z nonode@nohost <0.4753.0> 19a9210554 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 20
-2026-09-21T19:54:15.196133386Z [notice] 2026-09-21T19:54:15.196018Z nonode@nohost <0.4782.0> e698dfb7c2 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T19:54:15.885954182Z [notice] 2026-09-21T19:54:15.885743Z nonode@nohost <0.4752.0> 08101b3b94 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:15.885990898Z [notice] 2026-09-21T19:54:15.885824Z nonode@nohost <0.4751.0> d0c921901d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:15.887273659Z [notice] 2026-09-21T19:54:15.886871Z nonode@nohost <0.4753.0> 05d4cbc685 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:15.926991504Z [notice] 2026-09-21T19:54:15.926794Z nonode@nohost <0.4753.0> ef332ef861 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:15.957191052Z [notice] 2026-09-21T19:54:15.956858Z nonode@nohost <0.4753.0> e6f106f3f8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 30
-2026-09-21T19:54:15.958654511Z [notice] 2026-09-21T19:54:15.958243Z nonode@nohost <0.4753.0> d25bcc3653 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:15.983225353Z [notice] 2026-09-21T19:54:15.982983Z nonode@nohost <0.4753.0> 37ae9486d5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 24
-2026-09-21T19:54:18.467822434Z [notice] 2026-09-21T19:54:18.467423Z nonode@nohost <0.4751.0> 9fe0ad3bec couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:18.467963191Z [notice] 2026-09-21T19:54:18.467420Z nonode@nohost <0.4752.0> 28982f6bdd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:18.467968091Z [notice] 2026-09-21T19:54:18.467467Z nonode@nohost <0.4753.0> d1e2dedabe couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:18.503187280Z [notice] 2026-09-21T19:54:18.502949Z nonode@nohost <0.4753.0> a0b043a4e4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:18.531829046Z [notice] 2026-09-21T19:54:18.531614Z nonode@nohost <0.4753.0> e7ccb221be couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 28
-2026-09-21T19:54:18.532610141Z [notice] 2026-09-21T19:54:18.532513Z nonode@nohost <0.4753.0> 7c9b46d3a2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:18.559313701Z [notice] 2026-09-21T19:54:18.559117Z nonode@nohost <0.4753.0> 96e3f89fd3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 26
-2026-09-21T19:54:18.662352866Z [notice] 2026-09-21T19:54:18.662201Z nonode@nohost <0.4753.0> 3baca4e75b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:18.663114044Z [notice] 2026-09-21T19:54:18.663015Z nonode@nohost <0.4753.0> 1452d9f67a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:54:18.676459904Z [notice] 2026-09-21T19:54:18.676297Z nonode@nohost <0.4753.0> f47e691656 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
-2026-09-21T19:54:18.677046008Z [notice] 2026-09-21T19:54:18.676945Z nonode@nohost <0.4753.0> 2057f996d7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p 404 ok 0
-2026-09-21T19:54:18.677539929Z [error] 2026-09-21T19:54:18.677484Z nonode@nohost <0.4753.0> f3669b82a6 Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:54:18.707281565Z [notice] 2026-09-21T19:54:18.707110Z nonode@nohost <0.4753.0> f3669b82a6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p 201 ok 30
-2026-09-21T19:54:18.720419917Z [notice] 2026-09-21T19:54:18.720249Z nonode@nohost <0.4752.0> caed638556 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_security 200 ok 13
-2026-09-21T19:54:18.721474199Z [notice] 2026-09-21T19:54:18.721313Z nonode@nohost <0.4753.0> 9fe020cd87 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
-2026-09-21T19:54:18.722624919Z [notice] 2026-09-21T19:54:18.722437Z nonode@nohost <0.4753.0> c31ba18c76 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:54:18.735735223Z [notice] 2026-09-21T19:54:18.735254Z nonode@nohost <0.4753.0> 993f4eaab5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
-2026-09-21T19:54:18.736563375Z [notice] 2026-09-21T19:54:18.736470Z nonode@nohost <0.4753.0> 6a6ba9f887 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p 404 ok 1
-2026-09-21T19:54:18.737087934Z [error] 2026-09-21T19:54:18.737008Z nonode@nohost <0.4753.0> 27b0abacbb Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:54:18.769336730Z [notice] 2026-09-21T19:54:18.769188Z nonode@nohost <0.4753.0> 27b0abacbb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p 201 ok 33
-2026-09-21T19:54:18.783363238Z [notice] 2026-09-21T19:54:18.783213Z nonode@nohost <0.4752.0> b5c81b68da couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_security 200 ok 14
-2026-09-21T19:54:18.784022441Z [notice] 2026-09-21T19:54:18.783917Z nonode@nohost <0.4753.0> 88853f988c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
-2026-09-21T19:54:18.784767936Z [notice] 2026-09-21T19:54:18.784641Z nonode@nohost <0.4753.0> 450eb10c49 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%230?attachments=true 404 ok 0
-2026-09-21T19:54:18.785277699Z [notice] 2026-09-21T19:54:18.785171Z nonode@nohost <0.4753.0> ed1ddc5ecf couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/DYofeBGiuxLDR05seA8jQCLDBuqB%2FxS%2BaQeCUnyd7xY=?attachments=true 404 ok 0
-2026-09-21T19:54:18.874490856Z [notice] 2026-09-21T19:54:18.874338Z nonode@nohost <0.4753.0> 8f1c8b1315 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:18.875192112Z [notice] 2026-09-21T19:54:18.875093Z nonode@nohost <0.4753.0> 6f22433a6e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 0
-2026-09-21T19:54:18.875770425Z [notice] 2026-09-21T19:54:18.875660Z nonode@nohost <0.4753.0> 02ce27ee58 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 0
-2026-09-21T19:54:18.876367119Z [notice] 2026-09-21T19:54:18.876273Z nonode@nohost <0.4753.0> 06e2256b82 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%230?attachments=true 404 ok 0
-2026-09-21T19:54:18.876903928Z [notice] 2026-09-21T19:54:18.876812Z nonode@nohost <0.4753.0> 5faa6c6484 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/DYofeBGiuxLDR05seA8jQCLDBuqB%2FxS%2BaQeCUnyd7xY=?attachments=true 404 ok 0
-2026-09-21T19:54:19.131521914Z [notice] 2026-09-21T19:54:19.131369Z nonode@nohost <0.4753.0> b1da3e18c1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
-2026-09-21T19:54:19.132137828Z [notice] 2026-09-21T19:54:19.132012Z nonode@nohost <0.4753.0> 38590a2a8b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 0
-2026-09-21T19:54:19.132733007Z [notice] 2026-09-21T19:54:19.132627Z nonode@nohost <0.4753.0> ac0ae793a6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 0
-2026-09-21T19:54:19.133367871Z [notice] 2026-09-21T19:54:19.133281Z nonode@nohost <0.4753.0> 2ae0ede726 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 0
-2026-09-21T19:54:19.133882146Z [notice] 2026-09-21T19:54:19.133800Z nonode@nohost <0.4753.0> bd8006c3f5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 0
-2026-09-21T19:54:19.134457747Z [notice] 2026-09-21T19:54:19.134361Z nonode@nohost <0.4753.0> 47aa60f41c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 0
-2026-09-21T19:54:19.134989013Z [notice] 2026-09-21T19:54:19.134893Z nonode@nohost <0.4753.0> e49d7fb073 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 0
-2026-09-21T19:54:19.135753940Z [notice] 2026-09-21T19:54:19.135670Z nonode@nohost <0.4753.0> c33b7efc4d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FAsset%231?attachments=true 404 ok 0
-2026-09-21T19:54:19.136287613Z [notice] 2026-09-21T19:54:19.136186Z nonode@nohost <0.4753.0> 7fc51d52f5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/MJDh%2FMk%2FfpZxcw3xVc3UykRvzjtsrDjUVHCgFYnCnIM=?attachments=true 404 ok 0
-2026-09-21T19:54:20.240578216Z [notice] 2026-09-21T19:54:20.240469Z nonode@nohost <0.5187.0> 0570444c25 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:21.168935324Z [notice] 2026-09-21T19:54:21.168719Z nonode@nohost <0.4752.0> 055e485585 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:21.168983815Z [notice] 2026-09-21T19:54:21.168720Z nonode@nohost <0.4751.0> 871b02e545 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:21.168992792Z [notice] 2026-09-21T19:54:21.168720Z nonode@nohost <0.4753.0> f9c6e0b0e7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:21.203512344Z [notice] 2026-09-21T19:54:21.203356Z nonode@nohost <0.4753.0> 6370560af3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:21.203534700Z [notice] 2026-09-21T19:54:21.203372Z nonode@nohost <0.4752.0> b2c431d494 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:21.234713908Z [notice] 2026-09-21T19:54:21.234435Z nonode@nohost <0.4752.0> bfafbf5bfb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 31
-2026-09-21T19:54:21.234739286Z [notice] 2026-09-21T19:54:21.234434Z nonode@nohost <0.4753.0> 3c210bd5e0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 31
-2026-09-21T19:54:21.235601185Z [notice] 2026-09-21T19:54:21.235488Z nonode@nohost <0.4752.0> 854431ccbb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:21.259800873Z [notice] 2026-09-21T19:54:21.259607Z nonode@nohost <0.4752.0> 47973323fe couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 24
-2026-09-21T19:54:21.360488237Z [notice] 2026-09-21T19:54:21.360342Z nonode@nohost <0.4752.0> f5b40c9d44 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:21.361158698Z [notice] 2026-09-21T19:54:21.361061Z nonode@nohost <0.4752.0> 9d9eee2235 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 1
-2026-09-21T19:54:21.361771155Z [notice] 2026-09-21T19:54:21.361658Z nonode@nohost <0.4752.0> 1d08f04e34 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 0
-2026-09-21T19:54:21.362488142Z [notice] 2026-09-21T19:54:21.362384Z nonode@nohost <0.4752.0> a16c3ffe07 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%230?attachments=true 404 ok 1
-2026-09-21T19:54:21.363097453Z [notice] 2026-09-21T19:54:21.362985Z nonode@nohost <0.4752.0> ddb92ae72c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XP7NxLCbZ027yy0yLVlyjHYJXGFQlLTB4MVCGTNCLYE=?attachments=true 404 ok 0
-2026-09-21T19:54:21.450713172Z [notice] 2026-09-21T19:54:21.450569Z nonode@nohost <0.4752.0> 53ac50a3b6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:21.451535756Z [notice] 2026-09-21T19:54:21.451418Z nonode@nohost <0.4752.0> f440383ae7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 1
-2026-09-21T19:54:21.452198322Z [notice] 2026-09-21T19:54:21.452086Z nonode@nohost <0.4752.0> ca83a99530 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 1
-2026-09-21T19:54:21.452894922Z [notice] 2026-09-21T19:54:21.452794Z nonode@nohost <0.4752.0> 30a3e3ce9c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%230?attachments=true 404 ok 0
-2026-09-21T19:54:21.453486210Z [notice] 2026-09-21T19:54:21.453396Z nonode@nohost <0.4752.0> 258b6633ac couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XP7NxLCbZ027yy0yLVlyjHYJXGFQlLTB4MVCGTNCLYE=?attachments=true 404 ok 0
-2026-09-21T19:54:21.715661274Z [notice] 2026-09-21T19:54:21.715508Z nonode@nohost <0.4752.0> b2b4277a9f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 1
-2026-09-21T19:54:21.716298418Z [notice] 2026-09-21T19:54:21.716204Z nonode@nohost <0.4752.0> 0ce1b8b0bf couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 0
-2026-09-21T19:54:21.716917412Z [notice] 2026-09-21T19:54:21.716814Z nonode@nohost <0.4752.0> 296fc9f88d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 0
-2026-09-21T19:54:21.717594652Z [notice] 2026-09-21T19:54:21.717501Z nonode@nohost <0.4752.0> eb501e55f3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 0
-2026-09-21T19:54:21.718260085Z [notice] 2026-09-21T19:54:21.718146Z nonode@nohost <0.4752.0> a2a9889f67 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 0
-2026-09-21T19:54:21.718862014Z [notice] 2026-09-21T19:54:21.718776Z nonode@nohost <0.4752.0> 5535e3b4a7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 0
-2026-09-21T19:54:21.719466980Z [notice] 2026-09-21T19:54:21.719362Z nonode@nohost <0.4752.0> 586a69bd0d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 0
-2026-09-21T19:54:21.720191359Z [notice] 2026-09-21T19:54:21.720094Z nonode@nohost <0.4752.0> c924c5775a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FProduct%231?attachments=true 404 ok 0
-2026-09-21T19:54:21.720709549Z [notice] 2026-09-21T19:54:21.720615Z nonode@nohost <0.4752.0> fda245ab52 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/pRWkRrfuLEC8CYxeBe%2Br7sl7kaYVTEMN7O6uKC6JgHI=?attachments=true 404 ok 0
-2026-09-21T19:54:23.754888760Z [notice] 2026-09-21T19:54:23.753757Z nonode@nohost <0.4751.0> 268e88b181 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:23.754901753Z [notice] 2026-09-21T19:54:23.753919Z nonode@nohost <0.4753.0> 8b264d8a13 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:23.754904232Z [notice] 2026-09-21T19:54:23.754155Z nonode@nohost <0.4752.0> bf6fa17a16 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:23.787580411Z [notice] 2026-09-21T19:54:23.787438Z nonode@nohost <0.4751.0> fa730512fa couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:23.787599914Z [notice] 2026-09-21T19:54:23.787458Z nonode@nohost <0.4753.0> 4404275128 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:23.817628119Z [notice] 2026-09-21T19:54:23.817403Z nonode@nohost <0.4751.0> af949657f6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 30
-2026-09-21T19:54:23.817652198Z [notice] 2026-09-21T19:54:23.817396Z nonode@nohost <0.4753.0> ce79877b9e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 30
-2026-09-21T19:54:23.818568248Z [notice] 2026-09-21T19:54:23.818478Z nonode@nohost <0.4753.0> 1669b08d78 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:23.842810712Z [notice] 2026-09-21T19:54:23.842641Z nonode@nohost <0.4753.0> ce2dd6a354 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 24
-2026-09-21T19:54:23.939129670Z [notice] 2026-09-21T19:54:23.938962Z nonode@nohost <0.4753.0> 1879b847c1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:23.939857073Z [notice] 2026-09-21T19:54:23.939737Z nonode@nohost <0.4753.0> 274c589483 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 1
-2026-09-21T19:54:23.940524123Z [notice] 2026-09-21T19:54:23.940425Z nonode@nohost <0.4753.0> 926afe2746 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 1
-2026-09-21T19:54:23.941153536Z [notice] 2026-09-21T19:54:23.941052Z nonode@nohost <0.4753.0> 2a98c688b3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%230?attachments=true 404 ok 0
-2026-09-21T19:54:23.941786784Z [notice] 2026-09-21T19:54:23.941675Z nonode@nohost <0.4753.0> 9f6a5f34f7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XStM8n6yb9yTvmyt%2FdjF2AOjpJwthJCvnYX1PwP8HHE=?attachments=true 404 ok 0
-2026-09-21T19:54:24.028737127Z [notice] 2026-09-21T19:54:24.028567Z nonode@nohost <0.4753.0> e13e17adaf couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:24.029454597Z [notice] 2026-09-21T19:54:24.029334Z nonode@nohost <0.4753.0> e840e72846 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 1
-2026-09-21T19:54:24.030096788Z [notice] 2026-09-21T19:54:24.029986Z nonode@nohost <0.4753.0> 2cdb9b9380 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 0
-2026-09-21T19:54:24.030695081Z [notice] 2026-09-21T19:54:24.030596Z nonode@nohost <0.4753.0> 996ebec70d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%230?attachments=true 404 ok 0
-2026-09-21T19:54:24.031258563Z [notice] 2026-09-21T19:54:24.031161Z nonode@nohost <0.4753.0> 00fb41856d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XStM8n6yb9yTvmyt%2FdjF2AOjpJwthJCvnYX1PwP8HHE=?attachments=true 404 ok 0
-2026-09-21T19:54:24.295310282Z [notice] 2026-09-21T19:54:24.295153Z nonode@nohost <0.4753.0> e90f3b6fe8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 1
-2026-09-21T19:54:24.295946703Z [notice] 2026-09-21T19:54:24.295819Z nonode@nohost <0.4753.0> 82230ef020 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 0
-2026-09-21T19:54:24.296513135Z [notice] 2026-09-21T19:54:24.296419Z nonode@nohost <0.4753.0> 1d44e481ca couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 0
-2026-09-21T19:54:24.297217898Z [notice] 2026-09-21T19:54:24.297120Z nonode@nohost <0.4753.0> 6d4075fd4f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 1
-2026-09-21T19:54:24.297801135Z [notice] 2026-09-21T19:54:24.297701Z nonode@nohost <0.4753.0> b8a79d9f74 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 0
-2026-09-21T19:54:24.298389373Z [notice] 2026-09-21T19:54:24.298296Z nonode@nohost <0.4753.0> f0f144c320 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 0
-2026-09-21T19:54:24.299009124Z [notice] 2026-09-21T19:54:24.298915Z nonode@nohost <0.4753.0> 3cb7142092 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 0
-2026-09-21T19:54:24.299774574Z [notice] 2026-09-21T19:54:24.299664Z nonode@nohost <0.4753.0> 2da623d52e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 0
-2026-09-21T19:54:24.300345130Z [notice] 2026-09-21T19:54:24.300259Z nonode@nohost <0.4753.0> 4b4d78705c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/hYmd1mw2dHTlSpycogQDAsGPJtwowkvjKQoVblaDDyc=?attachments=true 404 ok 0
-2026-09-21T19:54:25.280715865Z [notice] 2026-09-21T19:54:25.280587Z nonode@nohost <0.5867.0> d0d8f5d344 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:26.331918660Z [notice] 2026-09-21T19:54:26.331731Z nonode@nohost <0.4752.0> 6b48cbc660 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:26.331937062Z [notice] 2026-09-21T19:54:26.331810Z nonode@nohost <0.4751.0> 69b32ae141 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:26.332001136Z [notice] 2026-09-21T19:54:26.331839Z nonode@nohost <0.4753.0> ae06ac65a8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:26.359069329Z [notice] 2026-09-21T19:54:26.358883Z nonode@nohost <0.4751.0> d52663d30c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:26.359099765Z [notice] 2026-09-21T19:54:26.358882Z nonode@nohost <0.4753.0> 0d098579e5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:26.388687009Z [notice] 2026-09-21T19:54:26.388216Z nonode@nohost <0.4751.0> 7e721a7596 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 29
-2026-09-21T19:54:26.389595138Z [notice] 2026-09-21T19:54:26.388209Z nonode@nohost <0.4753.0> 0d586882ff couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 29
-2026-09-21T19:54:26.389914065Z [notice] 2026-09-21T19:54:26.389759Z nonode@nohost <0.4751.0> f11844e551 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:26.412683325Z [notice] 2026-09-21T19:54:26.412480Z nonode@nohost <0.4751.0> f4fb66778a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 22
-2026-09-21T19:54:29.121155154Z [notice] 2026-09-21T19:54:29.120922Z nonode@nohost <0.4751.0> 4fe7f977dd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T19:54:29.148974425Z [notice] 2026-09-21T19:54:29.148709Z nonode@nohost <0.4751.0> 1f5a4f4399 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 28
-2026-09-21T19:54:29.149605546Z [notice] 2026-09-21T19:54:29.149480Z nonode@nohost <0.4751.0> 5b044b6deb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p 404 ok 1
-2026-09-21T19:54:29.150246535Z [error] 2026-09-21T19:54:29.150136Z nonode@nohost <0.4751.0> a5f34ffafc Request to create N=3 DB but only 1 node(s)
-2026-09-21T19:54:29.218521127Z [notice] 2026-09-21T19:54:29.218312Z nonode@nohost <0.4751.0> a5f34ffafc couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p 201 ok 69
-2026-09-21T19:54:29.244215229Z [notice] 2026-09-21T19:54:29.244027Z nonode@nohost <0.4753.0> 29e1ab45c8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_security 200 ok 25
-2026-09-21T19:54:29.245921421Z [notice] 2026-09-21T19:54:29.245706Z nonode@nohost <0.4753.0> 55eae4698d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:29.246008645Z [notice] 2026-09-21T19:54:29.245769Z nonode@nohost <0.4751.0> a376cd79d0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:29.246058592Z [notice] 2026-09-21T19:54:29.245806Z nonode@nohost <0.4752.0> fe8876c0ae couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:29.282798992Z [notice] 2026-09-21T19:54:29.282631Z nonode@nohost <0.4753.0> a75ad78bcc couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:29.305155601Z [notice] 2026-09-21T19:54:29.304918Z nonode@nohost <0.4753.0> 61c23e138c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 22
-2026-09-21T19:54:29.306211399Z [notice] 2026-09-21T19:54:29.305870Z nonode@nohost <0.4753.0> c2efb28312 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:29.327534558Z [notice] 2026-09-21T19:54:29.327295Z nonode@nohost <0.4753.0> 32304f916d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 21
-2026-09-21T19:54:30.322240456Z [notice] 2026-09-21T19:54:30.322116Z nonode@nohost <0.6383.0> 74c74d436a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:31.706944027Z [notice] 2026-09-21T19:54:31.706630Z nonode@nohost <0.4751.0> ddf3a91bbd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:31.707076192Z [notice] 2026-09-21T19:54:31.706950Z nonode@nohost <0.4753.0> cc177fe977 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:31.707121195Z [notice] 2026-09-21T19:54:31.706953Z nonode@nohost <0.4752.0> 6faf8a6068 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:31.745481358Z [notice] 2026-09-21T19:54:31.745324Z nonode@nohost <0.4753.0> 880e98048f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:31.775239801Z [notice] 2026-09-21T19:54:31.774998Z nonode@nohost <0.4753.0> 3d21fdd633 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 29
-2026-09-21T19:54:31.776480130Z [notice] 2026-09-21T19:54:31.776332Z nonode@nohost <0.4753.0> 2beba8d375 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:31.799593590Z [notice] 2026-09-21T19:54:31.799325Z nonode@nohost <0.4753.0> 26e556501d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 23
-2026-09-21T19:54:34.374127228Z [notice] 2026-09-21T19:54:34.373951Z nonode@nohost <0.4751.0> 208b552c57 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:34.374149561Z [notice] 2026-09-21T19:54:34.373962Z nonode@nohost <0.4752.0> f36f3db41d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:34.374663100Z [notice] 2026-09-21T19:54:34.374566Z nonode@nohost <0.4753.0> 3c76e94389 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:34.413222933Z [notice] 2026-09-21T19:54:34.413084Z nonode@nohost <0.4753.0> a94e838c35 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:34.441643588Z [notice] 2026-09-21T19:54:34.441468Z nonode@nohost <0.4753.0> b52b39c1b8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 28
-2026-09-21T19:54:34.442483158Z [notice] 2026-09-21T19:54:34.442366Z nonode@nohost <0.4753.0> cb5bd26890 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:34.466190464Z [notice] 2026-09-21T19:54:34.466042Z nonode@nohost <0.4753.0> aabb1aa03c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 23
-2026-09-21T19:54:34.846708190Z [notice] 2026-09-21T19:54:34.846549Z nonode@nohost <0.4753.0> e1d2266fba couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
-2026-09-21T19:54:34.847349427Z [notice] 2026-09-21T19:54:34.847240Z nonode@nohost <0.4753.0> ea54a0e953 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 0
-2026-09-21T19:54:34.847955812Z [notice] 2026-09-21T19:54:34.847864Z nonode@nohost <0.4753.0> b080cbaa60 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 0
-2026-09-21T19:54:34.848847963Z [notice] 2026-09-21T19:54:34.848747Z nonode@nohost <0.4753.0> cd4aba1316 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 1
-2026-09-21T19:54:34.849633467Z [notice] 2026-09-21T19:54:34.849540Z nonode@nohost <0.4753.0> 2e8f763efa couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 1
-2026-09-21T19:54:34.850379279Z [notice] 2026-09-21T19:54:34.850284Z nonode@nohost <0.4753.0> 7bc18ea33a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 1
-2026-09-21T19:54:34.851259063Z [notice] 2026-09-21T19:54:34.851162Z nonode@nohost <0.4753.0> 1c583a35e3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 1
-2026-09-21T19:54:34.852086264Z [notice] 2026-09-21T19:54:34.851983Z nonode@nohost <0.4753.0> 449961c5f4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 1
-2026-09-21T19:54:34.852827353Z [notice] 2026-09-21T19:54:34.852736Z nonode@nohost <0.4753.0> ced6369e1f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 1
-2026-09-21T19:54:34.853641785Z [notice] 2026-09-21T19:54:34.853560Z nonode@nohost <0.4753.0> 4faae10f05 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 1
-2026-09-21T19:54:34.854488771Z [notice] 2026-09-21T19:54:34.854384Z nonode@nohost <0.4753.0> a04f5cfb0a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 1
-2026-09-21T19:54:34.855264999Z [notice] 2026-09-21T19:54:34.855152Z nonode@nohost <0.4753.0> 75bafc036b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 1
-2026-09-21T19:54:34.856081371Z [notice] 2026-09-21T19:54:34.855986Z nonode@nohost <0.4753.0> ba6bf54065 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 1
-2026-09-21T19:54:34.856858630Z [notice] 2026-09-21T19:54:34.856761Z nonode@nohost <0.4753.0> edc2120e07 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 1
-2026-09-21T19:54:34.857596071Z [notice] 2026-09-21T19:54:34.857516Z nonode@nohost <0.4753.0> c76c30b750 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 1
-2026-09-21T19:54:34.858184048Z [notice] 2026-09-21T19:54:34.858097Z nonode@nohost <0.4753.0> 242c48ad27 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 0
-2026-09-21T19:54:35.367117157Z [notice] 2026-09-21T19:54:35.366973Z nonode@nohost <0.6724.0> a017631fea localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:36.896893484Z [notice] 2026-09-21T19:54:36.896706Z nonode@nohost <0.4753.0> 382774b189 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:36.896918510Z [notice] 2026-09-21T19:54:36.896712Z nonode@nohost <0.4751.0> 53dfbaa72f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:36.898480603Z [notice] 2026-09-21T19:54:36.898194Z nonode@nohost <0.4753.0> 22639d8d09 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/7XWJ%2B4R2UrBoN770EVs04Y%2BD%2Bm4kaGvitBMASjWWGlU=?attachments=true 200 ok 1
-2026-09-21T19:54:36.899671965Z [notice] 2026-09-21T19:54:36.899502Z nonode@nohost <0.4753.0> 464b8b8a6c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/MJDh%2FMk%2FfpZxcw3xVc3UykRvzjtsrDjUVHCgFYnCnIM=?attachments=true 200 ok 1
-2026-09-21T19:54:36.901456864Z [notice] 2026-09-21T19:54:36.901286Z nonode@nohost <0.4753.0> 51bf08fbac couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
-2026-09-21T19:54:36.902615556Z [notice] 2026-09-21T19:54:36.902448Z nonode@nohost <0.4753.0> 1587386522 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 1
-2026-09-21T19:54:36.958761187Z [notice] 2026-09-21T19:54:36.958425Z nonode@nohost <0.4753.0> c156e986eb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:37.011307815Z [notice] 2026-09-21T19:54:37.011042Z nonode@nohost <0.4753.0> 6bdb65a14e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 52
-2026-09-21T19:54:37.012384659Z [notice] 2026-09-21T19:54:37.012225Z nonode@nohost <0.4753.0> a49c392660 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:37.065462280Z [notice] 2026-09-21T19:54:37.065028Z nonode@nohost <0.4753.0> 61ac8c3dce couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 53
-2026-09-21T19:54:37.517285990Z [notice] 2026-09-21T19:54:37.517122Z nonode@nohost <0.4753.0> 7d327ed8f5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 1
-2026-09-21T19:54:37.517864284Z [notice] 2026-09-21T19:54:37.517772Z nonode@nohost <0.4753.0> f7a01ce680 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 0
-2026-09-21T19:54:37.518568404Z [notice] 2026-09-21T19:54:37.518457Z nonode@nohost <0.4753.0> ee4acddde1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 0
-2026-09-21T19:54:37.519461788Z [notice] 2026-09-21T19:54:37.519353Z nonode@nohost <0.4753.0> 59eea453d8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 1
-2026-09-21T19:54:37.520649061Z [notice] 2026-09-21T19:54:37.520425Z nonode@nohost <0.4753.0> 2b14f3c10d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 1
-2026-09-21T19:54:37.522739206Z [notice] 2026-09-21T19:54:37.522471Z nonode@nohost <0.4753.0> bac9008930 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 2
-2026-09-21T19:54:37.525878053Z [notice] 2026-09-21T19:54:37.525692Z nonode@nohost <0.4753.0> 0e7f5982f0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 3
-2026-09-21T19:54:37.527632030Z [notice] 2026-09-21T19:54:37.527484Z nonode@nohost <0.4753.0> d17e62a154 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 1
-2026-09-21T19:54:37.529204467Z [notice] 2026-09-21T19:54:37.528950Z nonode@nohost <0.4753.0> 13b7edf99b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 1
-2026-09-21T19:54:37.531380205Z [notice] 2026-09-21T19:54:37.530844Z nonode@nohost <0.4753.0> 24b27d24c3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 2
-2026-09-21T19:54:37.532960394Z [notice] 2026-09-21T19:54:37.532758Z nonode@nohost <0.4753.0> a75701dc91 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 2
-2026-09-21T19:54:37.535302840Z [notice] 2026-09-21T19:54:37.535123Z nonode@nohost <0.4753.0> 37fc8f9971 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 2
-2026-09-21T19:54:37.536623081Z [notice] 2026-09-21T19:54:37.536478Z nonode@nohost <0.4753.0> 9242207029 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 1
-2026-09-21T19:54:37.537633693Z [notice] 2026-09-21T19:54:37.537516Z nonode@nohost <0.4753.0> e87028e018 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 1
-2026-09-21T19:54:37.538659180Z [notice] 2026-09-21T19:54:37.538522Z nonode@nohost <0.4753.0> 1a8e426e59 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 1
-2026-09-21T19:54:37.541771498Z [notice] 2026-09-21T19:54:37.539353Z nonode@nohost <0.4753.0> a8ebf86dde couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 1
-2026-09-21T19:54:39.582246988Z [notice] 2026-09-21T19:54:39.582052Z nonode@nohost <0.4753.0> 3c2140b04a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:39.582968988Z [notice] 2026-09-21T19:54:39.582318Z nonode@nohost <0.4751.0> 197fda6128 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:39.583923561Z [notice] 2026-09-21T19:54:39.583731Z nonode@nohost <0.4751.0> a7c4c0b7b7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XiP0vMdRizwHJZDP7SjeSABvO6t1CDpZhXvda27SELo=?attachments=true 200 ok 1
-2026-09-21T19:54:39.585941386Z [notice] 2026-09-21T19:54:39.585736Z nonode@nohost <0.4751.0> caf929d2ec couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/pRWkRrfuLEC8CYxeBe%2Br7sl7kaYVTEMN7O6uKC6JgHI=?attachments=true 200 ok 2
-2026-09-21T19:54:39.587732751Z [notice] 2026-09-21T19:54:39.587548Z nonode@nohost <0.4751.0> 5ef9fe0b9b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 1
-2026-09-21T19:54:39.588691689Z [notice] 2026-09-21T19:54:39.588540Z nonode@nohost <0.4751.0> a50f4a8f18 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 1
-2026-09-21T19:54:39.638736827Z [notice] 2026-09-21T19:54:39.638585Z nonode@nohost <0.4751.0> 288fb2924a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:39.678805223Z [notice] 2026-09-21T19:54:39.678374Z nonode@nohost <0.4751.0> f9858487c9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 40
-2026-09-21T19:54:39.679491804Z [notice] 2026-09-21T19:54:39.679350Z nonode@nohost <0.4751.0> ce7a878eeb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:39.748840568Z [notice] 2026-09-21T19:54:39.748545Z nonode@nohost <0.4751.0> 02aca4894e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 69
-2026-09-21T19:54:40.235849314Z [notice] 2026-09-21T19:54:40.235674Z nonode@nohost <0.4751.0> 4fb0011bfa couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 1
-2026-09-21T19:54:40.236914146Z [notice] 2026-09-21T19:54:40.236793Z nonode@nohost <0.4751.0> daa9502cc5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 1
-2026-09-21T19:54:40.237896234Z [notice] 2026-09-21T19:54:40.237677Z nonode@nohost <0.4751.0> 00773e91a1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 1
-2026-09-21T19:54:40.238888757Z [notice] 2026-09-21T19:54:40.238751Z nonode@nohost <0.4751.0> de87871819 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 1
-2026-09-21T19:54:40.240324545Z [notice] 2026-09-21T19:54:40.239931Z nonode@nohost <0.4751.0> 200151baed couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 1
-2026-09-21T19:54:40.241507602Z [notice] 2026-09-21T19:54:40.241342Z nonode@nohost <0.4751.0> 36663e12ba couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 1
-2026-09-21T19:54:40.242560569Z [notice] 2026-09-21T19:54:40.242421Z nonode@nohost <0.4751.0> a750db1c3f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 1
-2026-09-21T19:54:40.243779992Z [notice] 2026-09-21T19:54:40.243560Z nonode@nohost <0.4751.0> 73d3559227 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 1
-2026-09-21T19:54:40.245685317Z [notice] 2026-09-21T19:54:40.245520Z nonode@nohost <0.4751.0> 5d3f50af84 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 2
-2026-09-21T19:54:40.246804709Z [notice] 2026-09-21T19:54:40.246647Z nonode@nohost <0.4751.0> 2732658292 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 1
-2026-09-21T19:54:40.248263768Z [notice] 2026-09-21T19:54:40.247711Z nonode@nohost <0.4751.0> 92ede58659 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 1
-2026-09-21T19:54:40.249057450Z [notice] 2026-09-21T19:54:40.248910Z nonode@nohost <0.4751.0> e135aca455 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 1
-2026-09-21T19:54:40.249978369Z [notice] 2026-09-21T19:54:40.249876Z nonode@nohost <0.4751.0> 7879985cee couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 1
-2026-09-21T19:54:40.250899302Z [notice] 2026-09-21T19:54:40.250788Z nonode@nohost <0.4751.0> f625f118d8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 1
-2026-09-21T19:54:40.251821663Z [notice] 2026-09-21T19:54:40.251702Z nonode@nohost <0.4751.0> ced9114504 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 1
-2026-09-21T19:54:40.252636041Z [notice] 2026-09-21T19:54:40.252500Z nonode@nohost <0.4751.0> 111a11bac2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 0
-2026-09-21T19:54:40.406564554Z [notice] 2026-09-21T19:54:40.406447Z nonode@nohost <0.7229.0> 27ce4958e1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:42.293210511Z [notice] 2026-09-21T19:54:42.293046Z nonode@nohost <0.4753.0> a3697b03b6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:42.293309554Z [notice] 2026-09-21T19:54:42.293189Z nonode@nohost <0.4751.0> 463927a53b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
-2026-09-21T19:54:42.294929883Z [notice] 2026-09-21T19:54:42.294748Z nonode@nohost <0.4751.0> 31806e7fbb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/z7lepuX3Mkpvh1Y4vpprQuz65AG3RwL0czqpizjLQhc=?attachments=true 200 ok 1
-2026-09-21T19:54:42.296574184Z [notice] 2026-09-21T19:54:42.296344Z nonode@nohost <0.4751.0> bf9d902c53 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/hYmd1mw2dHTlSpycogQDAsGPJtwowkvjKQoVblaDDyc=?attachments=true 200 ok 1
-2026-09-21T19:54:42.298335790Z [notice] 2026-09-21T19:54:42.298175Z nonode@nohost <0.4751.0> 67885e4679 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 1
-2026-09-21T19:54:42.300204947Z [notice] 2026-09-21T19:54:42.299937Z nonode@nohost <0.4751.0> 6de5e20560 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 1
-2026-09-21T19:54:42.360775219Z [notice] 2026-09-21T19:54:42.360607Z nonode@nohost <0.4751.0> bfcdc8954f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 1
-2026-09-21T19:54:42.420087902Z [notice] 2026-09-21T19:54:42.419400Z nonode@nohost <0.4751.0> eac0134f0d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 59
-2026-09-21T19:54:42.421308401Z [notice] 2026-09-21T19:54:42.421107Z nonode@nohost <0.4751.0> 5c2ae44b0d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 1
-2026-09-21T19:54:42.518289396Z [notice] 2026-09-21T19:54:42.517672Z nonode@nohost <0.4751.0> daf302aa0a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 96
-2026-09-21T19:54:45.448488589Z [notice] 2026-09-21T19:54:45.448363Z nonode@nohost <0.7618.0> 50f1dba5bf localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:50.485582588Z [notice] 2026-09-21T19:54:50.485473Z nonode@nohost <0.7708.0> fe63e9907d localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:54:55.534158686Z [notice] 2026-09-21T19:54:55.534030Z nonode@nohost <0.7783.0> 441e1fe7c7 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:55:00.573852284Z [notice] 2026-09-21T19:55:00.573739Z nonode@nohost <0.7873.0> 6a006cbe0a localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T19:55:05.615680322Z [notice] 2026-09-21T19:55:05.615558Z nonode@nohost <0.7948.0> ab2629cccf localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[info] 2026-12-23T13:56:35.231303Z nonode@nohost <0.218.0> -------- Preflight check: Checking For Monsters
+
+[info] 2026-12-23T13:56:35.232686Z nonode@nohost <0.218.0> -------- Preflight check: Asserting Admin Account
+
+[info] 2026-12-23T13:56:35.234955Z nonode@nohost <0.218.0> -------- Apache CouchDB 3.5.2 is starting.
+
+[info] 2026-12-23T13:56:35.235019Z nonode@nohost <0.219.0> -------- Starting couch_sup
+[info] 2026-12-23T13:56:35.292092Z nonode@nohost <0.218.0> -------- Apache CouchDB has started. Time to relax.
+
+[info] 2026-12-23T13:56:35.301258Z nonode@nohost <0.312.0> -------- rexi_server : started servers
+[info] 2026-12-23T13:56:35.302702Z nonode@nohost <0.316.0> -------- rexi_buffer : started servers
+[warning] 2026-12-23T13:56:35.331767Z nonode@nohost <0.324.0> -------- creating missing database: _nodes
+[info] 2026-12-23T13:56:35.331789Z nonode@nohost <0.325.0> -------- open_result error {not_found,no_db_file} for _nodes
+[notice] 2026-12-23T13:56:35.368540Z nonode@nohost <0.118.0> -------- config: [admins] admin set to '****' for reason nil
+[warning] 2026-12-23T13:56:35.379604Z nonode@nohost <0.337.0> -------- creating missing database: _dbs
+[info] 2026-12-23T13:56:35.379603Z nonode@nohost <0.340.0> -------- open_result error {not_found,no_db_file} for _dbs
+[notice] 2026-12-23T13:56:35.401209Z nonode@nohost <0.360.0> -------- mem3_reshard start init()
+[notice] 2026-12-23T13:56:35.401304Z nonode@nohost <0.361.0> -------- mem3_reshard db monitor <0.361.0> starting
+[notice] 2026-12-23T13:56:35.403704Z nonode@nohost <0.360.0> -------- mem3_reshard starting reloading jobs
+[notice] 2026-12-23T13:56:35.403782Z nonode@nohost <0.360.0> -------- mem3_reshard finished reloading jobs
+[info] 2026-12-23T13:56:35.426852Z nonode@nohost <0.367.0> -------- Apache CouchDB has started. Time to relax.
+
+[info] 2026-12-23T13:56:35.426982Z nonode@nohost <0.367.0> -------- Apache CouchDB has started on http://any:5984/
+[notice] 2026-12-23T13:56:35.429852Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
+[error] 2026-12-23T13:56:35.429958Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[error] 2026-12-23T13:56:35.430004Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[info] 2026-12-23T13:56:35.478969Z nonode@nohost <0.427.0> -------- couch_replicator_utils : loaded 150 os ca certificates
+[notice] 2026-12-23T13:56:35.500168Z nonode@nohost <0.450.0> -------- Missing system database _users
+[notice] 2026-12-23T13:56:39.790005Z nonode@nohost <0.118.0> -------- config: [couchdb] uuid set to 17dae1055c6a47ceab3931003168484d for reason nil
+[notice] 2026-12-23T13:56:39.802873Z nonode@nohost <0.579.0> 1db0278c33 localhost:5984 127.0.0.1 admin GET / 200 ok 133
+[notice] 2026-12-23T13:56:40.425997Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
+[error] 2026-12-23T13:56:40.426166Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[error] 2026-12-23T13:56:40.426251Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[notice] 2026-12-23T13:56:40.487699Z nonode@nohost <0.435.0> -------- Started replicator db changes listener <0.614.0>
+[notice] 2026-12-23T13:56:40.803519Z nonode@nohost <0.580.0> 86217afff3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET / 200 ok 1
+[notice] 2026-12-23T13:56:40.806383Z nonode@nohost <0.580.0> 4936e96c4a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_users 404 ok 3
+[error] 2026-12-23T13:56:40.813690Z nonode@nohost <0.580.0> 4648b54eb8 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:56:40.860045Z nonode@nohost <0.580.0> 4648b54eb8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_users 201 ok 53
+[notice] 2026-12-23T13:56:40.877761Z nonode@nohost <0.580.0> db7d1b9942 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_replicator 404 ok 17
+[error] 2026-12-23T13:56:40.880008Z nonode@nohost <0.580.0> 66cff60a98 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:56:40.907745Z nonode@nohost <0.580.0> 66cff60a98 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_replicator 201 ok 29
+[notice] 2026-12-23T13:56:40.918795Z nonode@nohost <0.581.0> cbac3d2926 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /_replicator/_security 200 ok 9
+[notice] 2026-12-23T13:56:40.945641Z nonode@nohost <0.580.0> 44de0f82f3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /_all_dbs 200 ok 26
+[notice] 2026-12-23T13:56:40.947751Z nonode@nohost <0.580.0> 41fb76b725 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /fabric__internal 404 ok 2
+[error] 2026-12-23T13:56:40.949758Z nonode@nohost <0.580.0> 193b62dc7a Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:56:40.980933Z nonode@nohost <0.580.0> 193b62dc7a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal 201 ok 33
+[notice] 2026-12-23T13:56:40.991554Z nonode@nohost <0.581.0> ef6b059d16 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal/_security 200 ok 10
+[notice] 2026-12-23T13:56:40.992870Z nonode@nohost <0.580.0> ec52c8d2f3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /fabric__internal/dataformatVersion?attachments=true 404 ok 1
+[notice] 2026-12-23T13:56:41.011105Z nonode@nohost <0.580.0> 08e6da30ca couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /fabric__internal/dataformatVersion 201 ok 18
+[notice] 2026-12-23T13:56:44.836148Z nonode@nohost <0.761.0> 9f651f53bb localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:56:49.879338Z nonode@nohost <0.894.0> d2838010ce localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:56:54.232583Z nonode@nohost <0.580.0> 4f6b96b17c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_ 404 ok 4
+[error] 2026-12-23T13:56:54.235829Z nonode@nohost <0.580.0> 235c7bcdb8 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:56:54.260648Z nonode@nohost <0.580.0> 235c7bcdb8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_ 201 ok 28
+[notice] 2026-12-23T13:56:54.270458Z nonode@nohost <0.581.0> 0eac2b2f16 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/_security 200 ok 9
+[notice] 2026-12-23T13:56:54.273533Z nonode@nohost <0.580.0> d1e7a3de29 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 2
+[notice] 2026-12-23T13:56:54.275754Z nonode@nohost <0.580.0> 9f6af5d768 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 404 ok 2
+[notice] 2026-12-23T13:56:54.283500Z nonode@nohost <0.580.0> afd6dda63c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 7
+[notice] 2026-12-23T13:56:54.287431Z nonode@nohost <0.580.0> fd5fd4d15b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 3
+[notice] 2026-12-23T13:56:54.295545Z nonode@nohost <0.580.0> abe7833e8d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 8
+[notice] 2026-12-23T13:56:54.297949Z nonode@nohost <0.580.0> c6e2f1e39f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle 404 ok 2
+[error] 2026-12-23T13:56:54.300836Z nonode@nohost <0.580.0> d8c5ee2b67 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:56:54.323210Z nonode@nohost <0.580.0> d8c5ee2b67 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle 201 ok 25
+[notice] 2026-12-23T13:56:54.332800Z nonode@nohost <0.581.0> 182f9faa1b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle/_security 200 ok 9
+[notice] 2026-12-23T13:56:54.335798Z nonode@nohost <0.580.0> 0ac52a7400 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/_all_docs?attachments=true&endkey=%22namespaces%2Fmetadata%2F%7F%22&include_docs=true&inclusive_end=false&limit=1001&startkey=%22namespaces%2Fmetadata%2F%22 200 ok 2
+[notice] 2026-12-23T13:56:54.351960Z nonode@nohost <0.580.0> a5c24231d9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 3
+[notice] 2026-12-23T13:56:54.358746Z nonode@nohost <0.580.0> 4ac7b19321 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 6
+[notice] 2026-12-23T13:56:54.361174Z nonode@nohost <0.580.0> d06a3b640f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_ 200 ok 2
+[notice] 2026-12-23T13:56:54.367627Z nonode@nohost <0.580.0> aaa8cc3c96 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/_security 200 ok 6
+[notice] 2026-12-23T13:56:54.372445Z nonode@nohost <0.580.0> 9bc0a4df5f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T13:56:54.382626Z nonode@nohost <0.580.0> f93924d732 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_/_bulk_docs 201 ok 9
+[notice] 2026-12-23T13:56:54.384788Z nonode@nohost <0.580.0> 38b8e087a7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 2
+[notice] 2026-12-23T13:56:54.390485Z nonode@nohost <0.580.0> e7003380e2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 5
+[notice] 2026-12-23T13:56:54.400648Z nonode@nohost <0.580.0> de9ac25a7f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/CHANNEL_CONFIG_ENV_BYTES?attachments=true 200 ok 5
+[notice] 2026-12-23T13:56:54.918760Z nonode@nohost <0.962.0> fecfb09037 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:56:59.963682Z nonode@nohost <0.1261.0> 6a60749bc7 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:57:05.054287Z nonode@nohost <0.1331.0> ded4fc238f localhost:5984 127.0.0.1 admin GET / 200 ok 46
+[info] 2026-12-23T13:57:05.297922Z nonode@nohost <0.312.0> -------- rexi_server : cluster stable
+[info] 2026-12-23T13:57:05.298204Z nonode@nohost <0.316.0> -------- rexi_buffer : cluster stable
+[notice] 2026-12-23T13:57:10.097294Z nonode@nohost <0.1426.0> 72a7132a88 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:57:15.187190Z nonode@nohost <0.1496.0> 000c2f6150 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:57:20.431935Z nonode@nohost <0.1602.0> ec52cb4907 localhost:5984 127.0.0.1 admin GET / 200 ok 30
+[notice] 2026-12-23T13:57:25.505142Z nonode@nohost <0.1696.0> 5e61ab7594 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:57:30.566949Z nonode@nohost <0.1767.0> 4b8f2bbe0c localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:57:35.612229Z nonode@nohost <0.1861.0> 772f6abfeb localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:57:40.673552Z nonode@nohost <0.1932.0> bb24ac70b3 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:57:45.758234Z nonode@nohost <0.2026.0> 9cfb073243 localhost:5984 127.0.0.1 admin GET / 200 ok 7
+[notice] 2026-12-23T13:57:50.798651Z nonode@nohost <0.2107.0> 17aae93a3f localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:57:56.110428Z nonode@nohost <0.2200.0> 6782f80e6b localhost:5984 127.0.0.1 admin GET / 200 ok 13
+[notice] 2026-12-23T13:58:01.379378Z nonode@nohost <0.2271.0> cfa9acc1bc localhost:5984 127.0.0.1 admin GET / 200 ok 7
+[notice] 2026-12-23T13:58:06.471655Z nonode@nohost <0.2371.0> e6c3f7af88 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:58:11.517507Z nonode@nohost <0.2464.0> f83b4dd106 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:58:16.562518Z nonode@nohost <0.2536.0> aaad138de1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:58:21.603705Z nonode@nohost <0.2629.0> f8c6ef028f localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:58:26.688822Z nonode@nohost <0.2701.0> 6f5b2c4a46 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:58:31.745385Z nonode@nohost <0.2794.0> 7d6bc03786 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:58:36.797644Z nonode@nohost <0.2867.0> a4044c3ac1 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:58:41.969525Z nonode@nohost <0.2960.0> a6d4b1d979 localhost:5984 127.0.0.1 admin GET / 200 ok 4
+[notice] 2026-12-23T13:58:47.102626Z nonode@nohost <0.3036.0> e94993cde4 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:58:52.176581Z nonode@nohost <0.3129.0> bee748f62c localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:58:57.227526Z nonode@nohost <0.3201.0> caf32c8ba5 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:59:02.303885Z nonode@nohost <0.3294.0> 5420d30c7d localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:59:07.370034Z nonode@nohost <0.3366.0> 38e3296a5e localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:12.419512Z nonode@nohost <0.3459.0> e0e1b2d172 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:17.560070Z nonode@nohost <0.3552.0> 065eb8887f localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:22.676567Z nonode@nohost <0.3624.0> 7c68185d25 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:59:27.784901Z nonode@nohost <0.3718.0> 6ec12c8bb7 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:32.830108Z nonode@nohost <0.3790.0> 9eb2c82788 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:59:37.873098Z nonode@nohost <0.3890.0> 654868d976 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:59:42.943879Z nonode@nohost <0.3962.0> d5764e396d localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:47.991977Z nonode@nohost <0.4059.0> 7291ac8700 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:59:53.122044Z nonode@nohost <0.4131.0> 143aa2cf18 localhost:5984 127.0.0.1 admin GET / 200 ok 4
+[notice] 2026-12-23T13:59:58.277502Z nonode@nohost <0.4224.0> 7ea2eeea7d localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:03.319075Z nonode@nohost <0.4296.0> 60a0246399 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:00:08.367088Z nonode@nohost <0.4389.0> 2757724051 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:00:13.403419Z nonode@nohost <0.4461.0> 4c47a36d85 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:00:18.442668Z nonode@nohost <0.4554.0> 162d747b82 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:23.488295Z nonode@nohost <0.4626.0> d7011a98c4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:00:28.552250Z nonode@nohost <0.4719.0> 0191fa75d1 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T14:00:33.608015Z nonode@nohost <0.4809.0> 04adca80ac localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:38.698905Z nonode@nohost <0.4885.0> 854d47766b localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:43.970801Z nonode@nohost <0.4978.0> 78b69201ad localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:49.179628Z nonode@nohost <0.5055.0> 086bf7ff8e localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:54.238850Z nonode@nohost <0.5147.0> 4ec969a8c4 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:00:59.283211Z nonode@nohost <0.5220.0> cda0ad25e2 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:01:04.372291Z nonode@nohost <0.5312.0> feaef05ac4 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T14:01:09.419667Z nonode@nohost <0.5385.0> e5a562a001 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:01:14.530235Z nonode@nohost <0.5478.0> 958438d8b0 localhost:5984 127.0.0.1 admin GET / 200 ok 6
+[notice] 2026-12-23T14:01:19.588628Z nonode@nohost <0.5567.0> 1cb1bef74e localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:01:24.636898Z nonode@nohost <0.5643.0> 80b9a86fdd localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:01:29.681931Z nonode@nohost <0.5733.0> cbb309c29c localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:01:34.723289Z nonode@nohost <0.5808.0> a654813daf localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:01:39.826647Z nonode@nohost <0.5898.0> 36a9606dca localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T14:01:44.913169Z nonode@nohost <0.5973.0> 03f4921579 localhost:5984 127.0.0.1 admin GET / 200 ok 6
+[notice] 2026-12-23T14:01:50.045056Z nonode@nohost <0.6069.0> e12b9928ef localhost:5984 127.0.0.1 admin GET / 200 ok 6
+[notice] 2026-12-23T14:01:55.180697Z nonode@nohost <0.6142.0> a11b007cea localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:00.230502Z nonode@nohost <0.6234.0> cf133b6330 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:05.275859Z nonode@nohost <0.6307.0> e14758b74b localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:02:10.307162Z nonode@nohost <0.6399.0> 37aa12c04d localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:02:15.363081Z nonode@nohost <0.6472.0> 4408e55c2c localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:02:20.424635Z nonode@nohost <0.6564.0> e50413b120 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:25.529951Z nonode@nohost <0.6637.0> f963d2d7f3 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:02:30.589245Z nonode@nohost <0.6729.0> 48ceef1b3c localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:35.782952Z nonode@nohost <0.6820.0> f184b492cb localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:40.934549Z nonode@nohost <0.6904.0> 0f6e947637 localhost:5984 127.0.0.1 admin GET / 200 ok 4
+[notice] 2026-12-23T14:02:45.997023Z nonode@nohost <0.6994.0> 62dc7e0eda localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:02:51.050401Z nonode@nohost <0.7073.0> 88ce0eb710 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:02:56.167295Z nonode@nohost <0.7164.0> 05e7e690a8 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T14:03:00.164811Z nonode@nohost <0.7230.0> 1434a38cf8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 6
+[notice] 2026-12-23T14:03:00.178601Z nonode@nohost <0.7230.0> cf10ddda89 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
+[notice] 2026-12-23T14:03:00.183776Z nonode@nohost <0.7230.0> 2a0faeeb33 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc 404 ok 5
+[error] 2026-12-23T14:03:00.188744Z nonode@nohost <0.7230.0> ae67568499 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T14:03:00.236836Z nonode@nohost <0.7230.0> ae67568499 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_lscc 201 ok 52
+[notice] 2026-12-23T14:03:00.250116Z nonode@nohost <0.7231.0> a78890893d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_lscc/_security 200 ok 10
+[notice] 2026-12-23T14:03:00.255177Z nonode@nohost <0.7230.0> 5e7e5a381b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:00.268361Z nonode@nohost <0.7230.0> 8b1c7d695c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 13
+[notice] 2026-12-23T14:03:00.271204Z nonode@nohost <0.7230.0> a8f2a4a458 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p 404 ok 2
+[error] 2026-12-23T14:03:00.274141Z nonode@nohost <0.7230.0> 3e04068f00 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T14:03:00.307233Z nonode@nohost <0.7230.0> 3e04068f00 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p 201 ok 36
+[notice] 2026-12-23T14:03:00.316500Z nonode@nohost <0.7231.0> bb4a2fbb90 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_security 200 ok 9
+[notice] 2026-12-23T14:03:00.321553Z nonode@nohost <0.7231.0> 378175518e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 5
+[notice] 2026-12-23T14:03:00.321546Z nonode@nohost <0.7230.0> ebf8771b54 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:00.321793Z nonode@nohost <0.7232.0> 9e15bdc84d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:00.340616Z nonode@nohost <0.7232.0> d82fc43591 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:00.357984Z nonode@nohost <0.7232.0> 166f58fee4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 17
+[notice] 2026-12-23T14:03:00.361656Z nonode@nohost <0.7232.0> 01240950f9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:00.370987Z nonode@nohost <0.7232.0> d34c2a35eb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 9
+[notice] 2026-12-23T14:03:01.211910Z nonode@nohost <0.7238.0> 99a5bd9bc3 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:03:03.376077Z nonode@nohost <0.7230.0> 22235d0142 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:03.376751Z nonode@nohost <0.7231.0> fe51a8cd5a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:03.377507Z nonode@nohost <0.7232.0> 4d08847b40 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:03.394718Z nonode@nohost <0.7232.0> 4b0e7d2a8a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:03.412076Z nonode@nohost <0.7232.0> ff0d1c8489 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 17
+[notice] 2026-12-23T14:03:03.415746Z nonode@nohost <0.7232.0> eebd2d96e4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:03.424489Z nonode@nohost <0.7232.0> 4b9322343c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 8
+[notice] 2026-12-23T14:03:06.274898Z nonode@nohost <0.7644.0> b8b4ed6616 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:03:06.475853Z nonode@nohost <0.7230.0> aa2797bdd2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 5
+[notice] 2026-12-23T14:03:06.475907Z nonode@nohost <0.7231.0> 02f26d1270 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 6
+[notice] 2026-12-23T14:03:06.478942Z nonode@nohost <0.7232.0> 0f93530a13 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 8
+[notice] 2026-12-23T14:03:06.495283Z nonode@nohost <0.7232.0> 58fcaa71e6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:06.532913Z nonode@nohost <0.7232.0> 076bec12ab couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/_bulk_docs 201 ok 31
+[notice] 2026-12-23T14:03:06.542985Z nonode@nohost <0.7232.0> 0807aedff3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 9
+[notice] 2026-12-23T14:03:06.563109Z nonode@nohost <0.7232.0> 0456259e28 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 20
+[notice] 2026-12-23T14:03:06.799066Z nonode@nohost <0.7232.0> a9fb7e0acf couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:06.801990Z nonode@nohost <0.7232.0> e996e6a3ef couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:06.808917Z nonode@nohost <0.7232.0> 19982d1bf3 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 7
+[notice] 2026-12-23T14:03:06.810781Z nonode@nohost <0.7232.0> cec124b45d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p 404 ok 1
+[error] 2026-12-23T14:03:06.812791Z nonode@nohost <0.7232.0> 45c3d91136 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T14:03:06.831462Z nonode@nohost <0.7232.0> 45c3d91136 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p 201 ok 20
+[notice] 2026-12-23T14:03:06.841436Z nonode@nohost <0.7231.0> 9b2801193a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_security 200 ok 9
+[notice] 2026-12-23T14:03:06.843157Z nonode@nohost <0.7232.0> 5d40fe69a6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:06.845634Z nonode@nohost <0.7232.0> 2c81ad90c9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:06.852111Z nonode@nohost <0.7232.0> 8722d761f7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 6
+[notice] 2026-12-23T14:03:06.854087Z nonode@nohost <0.7232.0> 6a1e2bbcde couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p 404 ok 1
+[error] 2026-12-23T14:03:06.855837Z nonode@nohost <0.7232.0> 6a39626955 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T14:03:06.874849Z nonode@nohost <0.7232.0> 6a39626955 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p 201 ok 20
+[notice] 2026-12-23T14:03:06.883956Z nonode@nohost <0.7231.0> d1b3e36ceb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_security 200 ok 8
+[notice] 2026-12-23T14:03:06.885794Z nonode@nohost <0.7232.0> 05c4f6b5ab couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:06.887327Z nonode@nohost <0.7232.0> e87cbc1e13 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%230?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:06.888689Z nonode@nohost <0.7232.0> 6d28157991 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/DYofeBGiuxLDR05seA8jQCLDBuqB%2FxS%2BaQeCUnyd7xY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.092320Z nonode@nohost <0.7232.0> dd8596efcc couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.093803Z nonode@nohost <0.7232.0> 0fb73e9d6e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.095166Z nonode@nohost <0.7232.0> f0ad4c15e6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.096495Z nonode@nohost <0.7232.0> 6bfcfbfe78 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%230?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.097926Z nonode@nohost <0.7232.0> 1fa34dc135 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/DYofeBGiuxLDR05seA8jQCLDBuqB%2FxS%2BaQeCUnyd7xY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.374415Z nonode@nohost <0.7232.0> c7a2d739d2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.377849Z nonode@nohost <0.7232.0> 84b52fbeb8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:07.381043Z nonode@nohost <0.7232.0> d2b37e0069 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:07.384246Z nonode@nohost <0.7232.0> 22046b7ee2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:07.387498Z nonode@nohost <0.7232.0> f8ef1a087b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:07.389208Z nonode@nohost <0.7232.0> fcf9ccdf7a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.390556Z nonode@nohost <0.7232.0> 3b35840544 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.391859Z nonode@nohost <0.7232.0> cee3f666fc couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.393479Z nonode@nohost <0.7232.0> 5330390014 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.395557Z nonode@nohost <0.7232.0> 96a946266c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:07.410690Z nonode@nohost <0.7232.0> 18c13dab7a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/channel_metadata 201 ok 15
+[notice] 2026-12-23T14:03:07.412832Z nonode@nohost <0.7232.0> 4218db300b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p 404 ok 2
+[error] 2026-12-23T14:03:07.414787Z nonode@nohost <0.7232.0> 2c9c24f2c6 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T14:03:07.442117Z nonode@nohost <0.7232.0> 2c9c24f2c6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p 201 ok 29
+[notice] 2026-12-23T14:03:07.451057Z nonode@nohost <0.7231.0> fa3783b2b4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_security 200 ok 8
+[notice] 2026-12-23T14:03:07.452945Z nonode@nohost <0.7232.0> d38574982c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.454448Z nonode@nohost <0.7232.0> 4b73ae803a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.455791Z nonode@nohost <0.7232.0> edf8efcc9d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.457196Z nonode@nohost <0.7232.0> 938a9810dd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.806882Z nonode@nohost <0.7232.0> d13711af66 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.808316Z nonode@nohost <0.7232.0> fc564145bd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.809718Z nonode@nohost <0.7232.0> a4e1c51d63 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.811069Z nonode@nohost <0.7232.0> b9cf0f0127 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.812447Z nonode@nohost <0.7232.0> 0f207eea4e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.813834Z nonode@nohost <0.7232.0> edb27eb4e9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.815267Z nonode@nohost <0.7232.0> 5fd6a8f244 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.817642Z nonode@nohost <0.7232.0> eef71e4209 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FAsset%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:07.819882Z nonode@nohost <0.7232.0> 0ef73de086 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/MJDh%2FMk%2FfpZxcw3xVc3UykRvzjtsrDjUVHCgFYnCnIM=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:09.840803Z nonode@nohost <0.7231.0> f410044842 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:09.840818Z nonode@nohost <0.7232.0> 2c026ce8c7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:09.840821Z nonode@nohost <0.7230.0> ae11b0133d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:09.857981Z nonode@nohost <0.7231.0> 5994f32b60 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:09.858013Z nonode@nohost <0.7232.0> c49fe75d46 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:09.875792Z nonode@nohost <0.7231.0> f9a1cf7f97 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 17
+[notice] 2026-12-23T14:03:09.880664Z nonode@nohost <0.7232.0> 56e604103e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 22
+[notice] 2026-12-23T14:03:09.884062Z nonode@nohost <0.7232.0> 094fa53467 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:09.895480Z nonode@nohost <0.7232.0> 1e4fc2b99b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 11
+[notice] 2026-12-23T14:03:10.106787Z nonode@nohost <0.7232.0> cc9f4535e8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.108615Z nonode@nohost <0.7232.0> 9be4d02aeb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.110677Z nonode@nohost <0.7232.0> b5c0e823e1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.113237Z nonode@nohost <0.7232.0> 6687de8e50 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%230?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.114989Z nonode@nohost <0.7232.0> 56a7f52aa7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XP7NxLCbZ027yy0yLVlyjHYJXGFQlLTB4MVCGTNCLYE=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.310459Z nonode@nohost <0.7232.0> 7cfc513518 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.313170Z nonode@nohost <0.7232.0> bd966b7b99 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.315111Z nonode@nohost <0.7232.0> 04db93ed3a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.317021Z nonode@nohost <0.7232.0> cbe41754e6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%230?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.318958Z nonode@nohost <0.7232.0> 3599d1027c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XP7NxLCbZ027yy0yLVlyjHYJXGFQlLTB4MVCGTNCLYE=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.528744Z nonode@nohost <0.7232.0> 00d663c52b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.531699Z nonode@nohost <0.7232.0> 4d884e8cb8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:10.534284Z nonode@nohost <0.7232.0> 0e4d77c9b8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:10.537047Z nonode@nohost <0.7232.0> a480b553b2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:10.540130Z nonode@nohost <0.7232.0> 6e4421a9c4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:10.542026Z nonode@nohost <0.7232.0> 5a9ba01278 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.544089Z nonode@nohost <0.7232.0> 26fb573503 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.546659Z nonode@nohost <0.7232.0> d3a62fd55a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.548492Z nonode@nohost <0.7232.0> 5affca280e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.549935Z nonode@nohost <0.7232.0> cd7dee1576 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.551229Z nonode@nohost <0.7232.0> c5a9afdee4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.552378Z nonode@nohost <0.7232.0> 95c5da5f65 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.553658Z nonode@nohost <0.7232.0> d3c18b2107 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.952594Z nonode@nohost <0.7232.0> 636b16d85d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.953907Z nonode@nohost <0.7232.0> 10538253c2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.955352Z nonode@nohost <0.7232.0> 8bca9886a7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.957483Z nonode@nohost <0.7232.0> 4f06df747a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.959144Z nonode@nohost <0.7232.0> 5276332054 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.961319Z nonode@nohost <0.7232.0> ff86a1452e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FProduct%231?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.963679Z nonode@nohost <0.7232.0> 6b343da5d6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:10.965864Z nonode@nohost <0.7232.0> 2493be81d9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FProduct%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:10.967551Z nonode@nohost <0.7232.0> 65ad6c3a7c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/pRWkRrfuLEC8CYxeBe%2Br7sl7kaYVTEMN7O6uKC6JgHI=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:11.319038Z nonode@nohost <0.8159.0> e4f5b8093d localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:03:12.994459Z nonode@nohost <0.7231.0> 0e7f5e637e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:12.994459Z nonode@nohost <0.7232.0> b26ad3dc54 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 5
+[notice] 2026-12-23T14:03:12.996544Z nonode@nohost <0.7230.0> df6285af8b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 7
+[notice] 2026-12-23T14:03:13.013830Z nonode@nohost <0.7230.0> 62a0a1f1a6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 6
+[notice] 2026-12-23T14:03:13.014066Z nonode@nohost <0.7231.0> 7a0906bc39 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 6
+[notice] 2026-12-23T14:03:13.032561Z nonode@nohost <0.7231.0> 680bb19f32 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 18
+[notice] 2026-12-23T14:03:13.040553Z nonode@nohost <0.7230.0> 20a54346c8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 26
+[notice] 2026-12-23T14:03:13.046390Z nonode@nohost <0.7230.0> 5edbe0cb84 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:13.056100Z nonode@nohost <0.7230.0> d634e098df couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 9
+[notice] 2026-12-23T14:03:13.292994Z nonode@nohost <0.7230.0> 5ca85c90b5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.295246Z nonode@nohost <0.7230.0> 477ed66067 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.297072Z nonode@nohost <0.7230.0> f728af56de couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.298959Z nonode@nohost <0.7230.0> 829738990b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%230?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.301072Z nonode@nohost <0.7230.0> 40e9f8d2d2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XStM8n6yb9yTvmyt%2FdjF2AOjpJwthJCvnYX1PwP8HHE=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.499354Z nonode@nohost <0.7230.0> 2974533f0f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.501926Z nonode@nohost <0.7230.0> ec58295211 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.503968Z nonode@nohost <0.7230.0> 010b907d96 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.505962Z nonode@nohost <0.7230.0> faaef5ecf0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%230?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.507639Z nonode@nohost <0.7230.0> b2665b64f1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XStM8n6yb9yTvmyt%2FdjF2AOjpJwthJCvnYX1PwP8HHE=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.727295Z nonode@nohost <0.7230.0> b0bc2c3d32 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 3
+[notice] 2026-12-23T14:03:13.729477Z nonode@nohost <0.7230.0> 77ea84179e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.731300Z nonode@nohost <0.7230.0> bd075cdc18 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.734060Z nonode@nohost <0.7230.0> be0530c38c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.737130Z nonode@nohost <0.7230.0> 7d94c72c41 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:13.739079Z nonode@nohost <0.7230.0> 1161d36d4d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.740573Z nonode@nohost <0.7230.0> 75a476ffa8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.742072Z nonode@nohost <0.7230.0> dd8fefa65b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.744251Z nonode@nohost <0.7230.0> b69a8f4566 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:13.747394Z nonode@nohost <0.7230.0> ca8305dad8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:13.751041Z nonode@nohost <0.7230.0> f35ca4409c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:13.754708Z nonode@nohost <0.7230.0> 9ef19a8e3f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:13.757542Z nonode@nohost <0.7230.0> e93e876441 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org1$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:14.127667Z nonode@nohost <0.7230.0> 17e3a27d36 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:14.129165Z nonode@nohost <0.7230.0> 5baf05e4c2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.130704Z nonode@nohost <0.7230.0> 87875cd188 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.132621Z nonode@nohost <0.7230.0> 856539215d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:14.134281Z nonode@nohost <0.7230.0> 1838711109 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.136000Z nonode@nohost <0.7230.0> 8bbe7451b2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/namespaces%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.137613Z nonode@nohost <0.7230.0> a114af897e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.139443Z nonode@nohost <0.7230.0> fc47f780ea couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/chaincode-sources%2Fmetadata%2FPrivateAgreement%231?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:14.141361Z nonode@nohost <0.7230.0> 9a0161f698 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/hYmd1mw2dHTlSpycogQDAsGPJtwowkvjKQoVblaDDyc=?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:16.171727Z nonode@nohost <0.7232.0> c452b00a69 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:16.171943Z nonode@nohost <0.7231.0> 049837a8e9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:16.172417Z nonode@nohost <0.7230.0> 4a2aa13c0a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:16.187715Z nonode@nohost <0.7230.0> a1a351e44c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:16.187782Z nonode@nohost <0.7231.0> 1491050d6b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:16.207189Z nonode@nohost <0.7230.0> 9152c47af2 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 19
+[notice] 2026-12-23T14:03:16.208633Z nonode@nohost <0.7231.0> 7f9c13b346 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$p_implicit_org_$org2$m$s$p/_bulk_docs 201 ok 20
+[notice] 2026-12-23T14:03:16.212427Z nonode@nohost <0.7231.0> 78e3897be1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:16.221919Z nonode@nohost <0.7231.0> 2889d3b2b6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 9
+[notice] 2026-12-23T14:03:16.377486Z nonode@nohost <0.8967.0> 5804b169cd localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:03:19.462992Z nonode@nohost <0.7232.0> 8cbf1c1c9c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:19.463042Z nonode@nohost <0.7231.0> 989126c60b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:19.463098Z nonode@nohost <0.7230.0> a9e844faea couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:19.477835Z nonode@nohost <0.7232.0> 263713f778 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:19.496933Z nonode@nohost <0.7232.0> a5c263b99e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 19
+[notice] 2026-12-23T14:03:19.500569Z nonode@nohost <0.7232.0> 34f1c54477 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:19.510575Z nonode@nohost <0.7232.0> 191e9f3587 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 10
+[notice] 2026-12-23T14:03:21.422277Z nonode@nohost <0.9309.0> 69afae0802 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:03:22.602680Z nonode@nohost <0.7232.0> 4c56a49ae9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:22.602726Z nonode@nohost <0.7230.0> 39f2d6c973 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:22.603769Z nonode@nohost <0.7231.0> 21d8c94c91 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:22.621062Z nonode@nohost <0.7231.0> 4a0b8d01e5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:22.642485Z nonode@nohost <0.7231.0> 509ea77462 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 21
+[notice] 2026-12-23T14:03:22.646446Z nonode@nohost <0.7231.0> be1afb101d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:22.654180Z nonode@nohost <0.7231.0> ac9e56b580 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 7
+[notice] 2026-12-23T14:03:25.709768Z nonode@nohost <0.7232.0> ccdcd97a8e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:25.710610Z nonode@nohost <0.7230.0> 9c27c3855e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:25.710622Z nonode@nohost <0.7231.0> bfd92e67ef couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:25.724295Z nonode@nohost <0.7231.0> 26d47a50cb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:25.745520Z nonode@nohost <0.7231.0> e517970c5c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/_bulk_docs 201 ok 20
+[notice] 2026-12-23T14:03:25.750337Z nonode@nohost <0.7231.0> 0798237d2b couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:25.760784Z nonode@nohost <0.7231.0> 3f7c1d99bb couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 10
+[notice] 2026-12-23T14:03:26.475417Z nonode@nohost <0.9504.0> 912f48c53e localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T14:03:26.767566Z nonode@nohost <0.7231.0> ed67a066c7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:26.768910Z nonode@nohost <0.7231.0> fb0082e814 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:26.770244Z nonode@nohost <0.7231.0> 0b56b09b61 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FAsset%2FSequence?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:26.773152Z nonode@nohost <0.7231.0> a2d8a72da6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.775802Z nonode@nohost <0.7231.0> 8ebc99fd4a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.778730Z nonode@nohost <0.7231.0> 1149c38ac1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:26.781353Z nonode@nohost <0.7231.0> 5f89460204 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.783989Z nonode@nohost <0.7231.0> 800bd32829 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Xi6xH97LQRULMYXHdUcCYwxcLUqfStIzUITSukEOL5c=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.786356Z nonode@nohost <0.7231.0> ba9fb5285e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/6dK5ST%2FMH9zqoSBrcuJz17tlVPmtuw61ix9dxIWbOdw=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.788726Z nonode@nohost <0.7231.0> fbd1a44094 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/CSrkJJbvnuOVD7G9MP9Tfoi8%2FBpz9KpLncyegtVDYeo=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.791168Z nonode@nohost <0.7231.0> 80d0eab813 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/bIRiPA7JDU7dYs4u%2Fwen8%2BZFE9Yb7XDXLco6oItzGMI=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:26.792567Z nonode@nohost <0.7231.0> 5430b5bcb0 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:28.833144Z nonode@nohost <0.7231.0> 2934d254ca couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:28.833165Z nonode@nohost <0.7230.0> 9be407fd18 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 2
+[notice] 2026-12-23T14:03:28.837911Z nonode@nohost <0.7231.0> 6ac9a9b695 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/7XWJ%2B4R2UrBoN770EVs04Y%2BD%2Bm4kaGvitBMASjWWGlU=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:28.842418Z nonode@nohost <0.7231.0> b3c370a387 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/MJDh%2FMk%2FfpZxcw3xVc3UykRvzjtsrDjUVHCgFYnCnIM=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:28.861899Z nonode@nohost <0.7231.0> 9d5a1efae7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FAsset?attachments=true 404 ok 4
+[notice] 2026-12-23T14:03:28.865609Z nonode@nohost <0.7231.0> 0a6c8d1a7d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Asset?attachments=true 404 ok 3
+[notice] 2026-12-23T14:03:28.883521Z nonode@nohost <0.7231.0> 60ec2c03a7 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 5
+[notice] 2026-12-23T14:03:28.902556Z nonode@nohost <0.7231.0> 74c375aa2a couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 18
+[notice] 2026-12-23T14:03:28.906399Z nonode@nohost <0.7231.0> 7fbe90e64f couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:28.918879Z nonode@nohost <0.7231.0> c064e2533c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 12
+[notice] 2026-12-23T14:03:30.061522Z nonode@nohost <0.7231.0> 1913af92ef couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:30.063533Z nonode@nohost <0.7231.0> a58453db4c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:30.066059Z nonode@nohost <0.7231.0> ca059477ad couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FProduct%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:30.070294Z nonode@nohost <0.7231.0> 27fd33aea9 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.073744Z nonode@nohost <0.7231.0> 5f36c0a792 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.077120Z nonode@nohost <0.7231.0> 675c9332a5 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.081028Z nonode@nohost <0.7231.0> ae64b94503 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.085325Z nonode@nohost <0.7231.0> e9f04e3185 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/TB9sUOmGgdlVDRTXSqO2JIz0FzBNw5n5l76uGhxpbEc=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:30.088831Z nonode@nohost <0.7231.0> beae883160 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/Rc3ZHHizy7%2B4GRXoLojg6%2FqwUbBFU1Lyvt3IcyZmD8I=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.092242Z nonode@nohost <0.7231.0> 05867c1606 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/76K7lHH5lLR0EGdgQVWhImhMOZQhuU%2BVfjBFtQl0jGg=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.096086Z nonode@nohost <0.7231.0> c5d4d41211 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/4kWS03HelfklM3r0oESMT%2F8jyXeZtfLmIErlpyNNt98=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:30.099218Z nonode@nohost <0.7231.0> b6d4628b1c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:31.519094Z nonode@nohost <0.9872.0> adb0093a60 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:03:32.149332Z nonode@nohost <0.7231.0> 01bf01c2f6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:32.149967Z nonode@nohost <0.7230.0> a0167c1175 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T14:03:32.154908Z nonode@nohost <0.7230.0> 315896c484 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/XiP0vMdRizwHJZDP7SjeSABvO6t1CDpZhXvda27SELo=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:32.159820Z nonode@nohost <0.7230.0> 4a28c64dab couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/pRWkRrfuLEC8CYxeBe%2Br7sl7kaYVTEMN7O6uKC6JgHI=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:32.176175Z nonode@nohost <0.7230.0> ff634966e6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FProduct?attachments=true 404 ok 6
+[notice] 2026-12-23T14:03:32.180537Z nonode@nohost <0.7230.0> 13e73e9c8c couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/Product?attachments=true 404 ok 4
+[notice] 2026-12-23T14:03:32.198758Z nonode@nohost <0.7230.0> 767c3fd63d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 8
+[notice] 2026-12-23T14:03:32.221529Z nonode@nohost <0.7230.0> 47ba991dae couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 22
+[notice] 2026-12-23T14:03:32.226497Z nonode@nohost <0.7230.0> ed8b0e9502 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:32.243985Z nonode@nohost <0.7230.0> 13b226ad54 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 17
+[notice] 2026-12-23T14:03:33.417716Z nonode@nohost <0.7230.0> f9067ddd10 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:33.419456Z nonode@nohost <0.7230.0> 37fb925f08 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 1
+[notice] 2026-12-23T14:03:33.422019Z nonode@nohost <0.7230.0> 59f49276fd couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Ffields%2FPrivateAgreement%2FSequence?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:33.424986Z nonode@nohost <0.7230.0> 1296b93a42 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 2
+[notice] 2026-12-23T14:03:33.428127Z nonode@nohost <0.7230.0> 366b595919 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.431775Z nonode@nohost <0.7230.0> d87c05feea couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.435572Z nonode@nohost <0.7230.0> 19a2824f90 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.438788Z nonode@nohost <0.7230.0> 172a535467 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/9zpRb%2FLHF7BpXT6uWKWPutwDDEXTG3Oi%2BWj5T%2BazIOY=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.441970Z nonode@nohost <0.7230.0> c3e9437bae couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/0HlrwWTIHUEo15P%2BAEIBBoA%2FP%2BoYwZh5JgDHo7DY4WM=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.445347Z nonode@nohost <0.7230.0> 3352d13e79 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/PTONcgPvd705WikNPvv46oRCOzl6ASgIfK7dwN2OMig=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.448689Z nonode@nohost <0.7230.0> 27d110724d couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org3$m$s$p/IAdunTi9hyyrc4Wd2MrQSO3W9laaVu3V59lFgKTLteA=?attachments=true 200 ok 3
+[notice] 2026-12-23T14:03:33.451624Z nonode@nohost <0.7230.0> 9701b04c25 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 2
+[notice] 2026-12-23T14:03:35.500288Z nonode@nohost <0.7230.0> 7a439749ee couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel_lscc/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:35.500728Z nonode@nohost <0.7231.0> a6ccec45c4 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 3
+[notice] 2026-12-23T14:03:35.505352Z nonode@nohost <0.7231.0> 2f75353e86 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/z7lepuX3Mkpvh1Y4vpprQuz65AG3RwL0czqpizjLQhc=?attachments=true 200 ok 4
+[notice] 2026-12-23T14:03:35.511088Z nonode@nohost <0.7231.0> c6028adb4e couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle$$h_implicit_org_$org2$m$s$p/hYmd1mw2dHTlSpycogQDAsGPJtwowkvjKQoVblaDDyc=?attachments=true 200 ok 5
+[notice] 2026-12-23T14:03:35.529080Z nonode@nohost <0.7231.0> 8f35c1c4d6 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel__lifecycle/namespaces%2Fmetadata%2FPrivateAgreement?attachments=true 404 ok 5
+[notice] 2026-12-23T14:03:35.533774Z nonode@nohost <0.7231.0> 3de540b1a8 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_lscc/PrivateAgreement?attachments=true 404 ok 4
+[notice] 2026-12-23T14:03:35.555314Z nonode@nohost <0.7231.0> f2174b5740 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_all_docs?include_docs=true 200 ok 7
+[notice] 2026-12-23T14:03:35.577701Z nonode@nohost <0.7231.0> ddbe46b148 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin POST /defaultchannel__lifecycle/_bulk_docs 201 ok 22
+[notice] 2026-12-23T14:03:35.583627Z nonode@nohost <0.7231.0> ee1f447584 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin GET /defaultchannel_/statedb_savepoint?attachments=true 200 ok 5
+[notice] 2026-12-23T14:03:35.598446Z nonode@nohost <0.7231.0> fb7c36c2f1 couchdb.peer0.org2.fno-s5.com:5984 172.22.0.12 admin PUT /defaultchannel_/statedb_savepoint 201 ok 14
+[notice] 2026-12-23T14:03:36.594210Z nonode@nohost <0.10217.0> 45d22d1d1d localhost:5984 127.0.0.1 admin GET / 200 ok 4
+[notice] 2026-12-23T14:03:41.633624Z nonode@nohost <0.10413.0> 12b5cab5b1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:03:46.683053Z nonode@nohost <0.10491.0> 78c33e9efa localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:03:51.740781Z nonode@nohost <0.10583.0> b229e4dbe8 localhost:5984 127.0.0.1 admin GET / 200 ok 4
+[notice] 2026-12-23T14:03:56.784541Z nonode@nohost <0.10660.0> b4ae35b361 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:01.826055Z nonode@nohost <0.10748.0> a8ab2c71a0 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:04:06.881204Z nonode@nohost <0.10825.0> 9293bedd27 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:04:11.918213Z nonode@nohost <0.10918.0> 93f3f53b46 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:16.959024Z nonode@nohost <0.10995.0> 5d373e82cb localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:21.999369Z nonode@nohost <0.11093.0> 6f53bff76a localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:27.040503Z nonode@nohost <0.11170.0> d96e3897b2 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:32.080656Z nonode@nohost <0.11263.0> 3e2dcc18c2 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:37.127610Z nonode@nohost <0.11341.0> d885c72f81 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:42.161137Z nonode@nohost <0.11434.0> 6934c8c9db localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:04:47.207252Z nonode@nohost <0.11515.0> 6f8e249495 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:04:52.249108Z nonode@nohost <0.11603.0> 9067844bdb localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:04:57.289838Z nonode@nohost <0.11680.0> bcbbaac040 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:02.334122Z nonode@nohost <0.11768.0> 09b75efc38 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:07.371807Z nonode@nohost <0.11845.0> ded7c5043d localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:12.403982Z nonode@nohost <0.11933.0> 0381da8ca4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:17.446434Z nonode@nohost <0.12010.0> 3e0645af93 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:22.489686Z nonode@nohost <0.12098.0> ff24a6e01a localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:27.530269Z nonode@nohost <0.12175.0> 644f89d6c9 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:32.571355Z nonode@nohost <0.12263.0> 81b3d5bc32 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:37.619195Z nonode@nohost <0.12347.0> 8d8da4f97a localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:42.652947Z nonode@nohost <0.12435.0> 148bd0d5d4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:47.692875Z nonode@nohost <0.12525.0> 30ecdf8926 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:52.735177Z nonode@nohost <0.12604.0> eaf38f02b2 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:05:57.779547Z nonode@nohost <0.12691.0> e2e1311c6f localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:02.819656Z nonode@nohost <0.12769.0> 5a6f267fd8 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:07.866199Z nonode@nohost <0.12856.0> 79224c9302 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:06:12.911083Z nonode@nohost <0.12934.0> ce2463c4fb localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:17.956883Z nonode@nohost <0.13021.0> cb78aa55ad localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:06:22.999822Z nonode@nohost <0.13099.0> 0a2314f25b localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:28.041423Z nonode@nohost <0.13186.0> 9de565c3ea localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:33.084877Z nonode@nohost <0.13264.0> fa2047c0ae localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:38.128285Z nonode@nohost <0.13352.0> 2496fc9131 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:06:43.166045Z nonode@nohost <0.13430.0> f1aff6bc89 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:48.204466Z nonode@nohost <0.13521.0> f3bff31aec localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:53.260280Z nonode@nohost <0.13599.0> f6b3d8f6b1 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:06:58.310958Z nonode@nohost <0.13686.0> 01c338bb61 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:07:03.355506Z nonode@nohost <0.13764.0> 24c10489a0 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:08.396519Z nonode@nohost <0.13851.0> f3dd8056c3 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:13.437775Z nonode@nohost <0.13929.0> b844fce3b4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:18.479076Z nonode@nohost <0.14016.0> bd195fe7f4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:23.520273Z nonode@nohost <0.14094.0> 1923edf29f localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:28.561502Z nonode@nohost <0.14181.0> 13ed6b1613 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:07:33.603080Z nonode@nohost <0.14259.0> d147142a4d localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:38.643455Z nonode@nohost <0.14346.0> 7b3a9a5f0b localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:43.676846Z nonode@nohost <0.14424.0> a010e68b04 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:48.717223Z nonode@nohost <0.14515.0> ba185b28f6 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:53.761095Z nonode@nohost <0.14601.0> bd94cc46b3 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:07:58.819460Z nonode@nohost <0.14680.0> 861d97cda4 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:08:03.864282Z nonode@nohost <0.14767.0> 03df92f5fc localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:08:08.906083Z nonode@nohost <0.14845.0> 3791dfb531 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:08:13.939877Z nonode@nohost <0.14932.0> 6099b9f173 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:08:18.982496Z nonode@nohost <0.15010.0> 9eee6508a4 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:08:24.026507Z nonode@nohost <0.15097.0> b31b58b8dc localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T14:08:29.074741Z nonode@nohost <0.15175.0> 82bfc5fecb localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:08:34.118988Z nonode@nohost <0.15262.0> fe39d00feb localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T14:08:39.166065Z nonode@nohost <0.15348.0> a0c8c03c3f localhost:5984 127.0.0.1 admin GET / 200 ok 1

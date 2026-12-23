@@ -1,122 +1,115 @@
-2026-09-21T18:45:11.339773179Z [info] 2026-09-21T18:45:11.339640Z nonode@nohost <0.218.0> -------- Preflight check: Checking For Monsters
-2026-09-21T18:45:11.339805914Z 
-2026-09-21T18:45:11.340558849Z [info] 2026-09-21T18:45:11.340469Z nonode@nohost <0.218.0> -------- Preflight check: Asserting Admin Account
-2026-09-21T18:45:11.340566852Z 
-2026-09-21T18:45:11.342244777Z [info] 2026-09-21T18:45:11.342150Z nonode@nohost <0.218.0> -------- Apache CouchDB 3.5.2 is starting.
-2026-09-21T18:45:11.342252054Z 
-2026-09-21T18:45:11.342284765Z [info] 2026-09-21T18:45:11.342191Z nonode@nohost <0.219.0> -------- Starting couch_sup
-2026-09-21T18:45:11.379113396Z [info] 2026-09-21T18:45:11.378965Z nonode@nohost <0.218.0> -------- Apache CouchDB has started. Time to relax.
-2026-09-21T18:45:11.379137822Z 
-2026-09-21T18:45:11.382857260Z [info] 2026-09-21T18:45:11.382761Z nonode@nohost <0.312.0> -------- rexi_server : started servers
-2026-09-21T18:45:11.383582048Z [info] 2026-09-21T18:45:11.383513Z nonode@nohost <0.316.0> -------- rexi_buffer : started servers
-2026-09-21T18:45:11.399661590Z [warning] 2026-09-21T18:45:11.399505Z nonode@nohost <0.324.0> -------- creating missing database: _nodes
-2026-09-21T18:45:11.399683478Z [info] 2026-09-21T18:45:11.399549Z nonode@nohost <0.325.0> -------- open_result error {not_found,no_db_file} for _nodes
-2026-09-21T18:45:11.449081741Z [info] 2026-09-21T18:45:11.448922Z nonode@nohost <0.340.0> -------- open_result error {not_found,no_db_file} for _dbs
-2026-09-21T18:45:11.449103754Z [warning] 2026-09-21T18:45:11.448927Z nonode@nohost <0.337.0> -------- creating missing database: _dbs
-2026-09-21T18:45:11.469313763Z [notice] 2026-09-21T18:45:11.469144Z nonode@nohost <0.118.0> -------- config: [admins] admin set to '****' for reason nil
-2026-09-21T18:45:11.475121838Z [notice] 2026-09-21T18:45:11.474964Z nonode@nohost <0.360.0> -------- mem3_reshard start init()
-2026-09-21T18:45:11.475144120Z [notice] 2026-09-21T18:45:11.474995Z nonode@nohost <0.361.0> -------- mem3_reshard db monitor <0.361.0> starting
-2026-09-21T18:45:11.476167050Z [notice] 2026-09-21T18:45:11.476068Z nonode@nohost <0.360.0> -------- mem3_reshard starting reloading jobs
-2026-09-21T18:45:11.476181871Z [notice] 2026-09-21T18:45:11.476104Z nonode@nohost <0.360.0> -------- mem3_reshard finished reloading jobs
-2026-09-21T18:45:11.489407968Z [info] 2026-09-21T18:45:11.489274Z nonode@nohost <0.367.0> -------- Apache CouchDB has started. Time to relax.
-2026-09-21T18:45:11.489429899Z 
-2026-09-21T18:45:11.489431899Z [info] 2026-09-21T18:45:11.489322Z nonode@nohost <0.367.0> -------- Apache CouchDB has started on http://any:5984/
-2026-09-21T18:45:11.490307721Z [notice] 2026-09-21T18:45:11.490220Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
-2026-09-21T18:45:11.490433430Z [error] 2026-09-21T18:45:11.490303Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
-2026-09-21T18:45:11.490447130Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T18:45:11.490450536Z 
-2026-09-21T18:45:11.490522112Z [error] 2026-09-21T18:45:11.490355Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
-2026-09-21T18:45:11.490526158Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T18:45:11.490528765Z 
-2026-09-21T18:45:11.527416099Z [info] 2026-09-21T18:45:11.527243Z nonode@nohost <0.427.0> -------- couch_replicator_utils : loaded 150 os ca certificates
-2026-09-21T18:45:11.539696715Z [notice] 2026-09-21T18:45:11.539528Z nonode@nohost <0.450.0> -------- Missing system database _users
-2026-09-21T18:45:16.129778072Z [notice] 2026-09-21T18:45:16.129577Z nonode@nohost <0.118.0> -------- config: [couchdb] uuid set to 33b65b9adddc6716462c4750b23e8041 for reason nil
-2026-09-21T18:45:16.136247865Z [notice] 2026-09-21T18:45:16.136127Z nonode@nohost <0.579.0> 4ac9591006 localhost:5984 127.0.0.1 admin GET / 200 ok 128
-2026-09-21T18:45:16.491573049Z [notice] 2026-09-21T18:45:16.491416Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
-2026-09-21T18:45:16.491634388Z [error] 2026-09-21T18:45:16.491510Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
-2026-09-21T18:45:16.491642551Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T18:45:16.491646003Z 
-2026-09-21T18:45:16.491704082Z [error] 2026-09-21T18:45:16.491550Z nonode@nohost emulator -------- Error in process <0.613.0> with exit value:
-2026-09-21T18:45:16.491708272Z {database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
-2026-09-21T18:45:16.491720040Z 
-2026-09-21T18:45:16.536339134Z [notice] 2026-09-21T18:45:16.536188Z nonode@nohost <0.435.0> -------- Started replicator db changes listener <0.614.0>
-2026-09-21T18:45:17.289945750Z [notice] 2026-09-21T18:45:17.289788Z nonode@nohost <0.580.0> c222ae2cdf couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET / 200 ok 1
-2026-09-21T18:45:17.291991488Z [notice] 2026-09-21T18:45:17.291856Z nonode@nohost <0.580.0> 7a279fed60 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_users 404 ok 2
-2026-09-21T18:45:17.297375314Z [error] 2026-09-21T18:45:17.297242Z nonode@nohost <0.580.0> 84386430ca Request to create N=3 DB but only 1 node(s)
-2026-09-21T18:45:17.335776031Z [notice] 2026-09-21T18:45:17.335267Z nonode@nohost <0.580.0> 84386430ca couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_users 201 ok 43
-2026-09-21T18:45:17.342485077Z [notice] 2026-09-21T18:45:17.341756Z nonode@nohost <0.580.0> 3fd34f7758 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_replicator 404 ok 6
-2026-09-21T18:45:17.343476875Z [error] 2026-09-21T18:45:17.343198Z nonode@nohost <0.580.0> 2c5952a8ca Request to create N=3 DB but only 1 node(s)
-2026-09-21T18:45:17.398122589Z [notice] 2026-09-21T18:45:17.397960Z nonode@nohost <0.580.0> 2c5952a8ca couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_replicator 201 ok 56
-2026-09-21T18:45:17.414490856Z [notice] 2026-09-21T18:45:17.414341Z nonode@nohost <0.581.0> ad4263b708 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_replicator/_security 200 ok 16
-2026-09-21T18:45:17.423098626Z [notice] 2026-09-21T18:45:17.422848Z nonode@nohost <0.580.0> 6871a8e4ff couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_all_dbs 200 ok 8
-2026-09-21T18:45:17.423814050Z [notice] 2026-09-21T18:45:17.423670Z nonode@nohost <0.580.0> 4d2a27a045 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /fabric__internal 404 ok 1
-2026-09-21T18:45:17.424353078Z [error] 2026-09-21T18:45:17.424252Z nonode@nohost <0.580.0> 2b58160e20 Request to create N=3 DB but only 1 node(s)
-2026-09-21T18:45:17.453924861Z [notice] 2026-09-21T18:45:17.453758Z nonode@nohost <0.580.0> 2b58160e20 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal 201 ok 30
-2026-09-21T18:45:17.467991918Z [notice] 2026-09-21T18:45:17.467829Z nonode@nohost <0.581.0> 0e8de558c8 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal/_security 200 ok 14
-2026-09-21T18:45:17.468759693Z [notice] 2026-09-21T18:45:17.468634Z nonode@nohost <0.580.0> 8ee687dcba couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /fabric__internal/dataformatVersion?attachments=true 404 ok 1
-2026-09-21T18:45:17.486048189Z [notice] 2026-09-21T18:45:17.485860Z nonode@nohost <0.580.0> 781cad91fe couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal/dataformatVersion 201 ok 17
-2026-09-21T18:45:21.173970972Z [notice] 2026-09-21T18:45:21.173856Z nonode@nohost <0.759.0> 9133aaf479 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:45:26.214965605Z [notice] 2026-09-21T18:45:26.214849Z nonode@nohost <0.893.0> 1a390323e4 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:45:26.383424370Z [info] 2026-09-21T18:45:26.383271Z nonode@nohost <0.312.0> -------- rexi_server : cluster stable
-2026-09-21T18:45:26.383452526Z [info] 2026-09-21T18:45:26.383302Z nonode@nohost <0.316.0> -------- rexi_buffer : cluster stable
-2026-09-21T18:45:31.254736591Z [notice] 2026-09-21T18:45:31.254611Z nonode@nohost <0.960.0> 4d7a7e3a86 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:45:32.480818016Z [notice] 2026-09-21T18:45:32.480679Z nonode@nohost <0.580.0> 53d2930a01 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_ 404 ok 1
-2026-09-21T18:45:32.481367798Z [error] 2026-09-21T18:45:32.481281Z nonode@nohost <0.580.0> 535e7b59f0 Request to create N=3 DB but only 1 node(s)
-2026-09-21T18:45:32.510800762Z [notice] 2026-09-21T18:45:32.510630Z nonode@nohost <0.580.0> 535e7b59f0 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_ 201 ok 30
-2026-09-21T18:45:32.524729775Z [notice] 2026-09-21T18:45:32.524595Z nonode@nohost <0.581.0> eeb04ae366 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/_security 200 ok 14
-2026-09-21T18:45:32.525514599Z [notice] 2026-09-21T18:45:32.525412Z nonode@nohost <0.580.0> 245f39fa0b couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 1
-2026-09-21T18:45:32.526231829Z [notice] 2026-09-21T18:45:32.526131Z nonode@nohost <0.580.0> ee3765ec05 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 404 ok 1
-2026-09-21T18:45:32.539356654Z [notice] 2026-09-21T18:45:32.539168Z nonode@nohost <0.580.0> 5c94c88e20 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 13
-2026-09-21T18:45:32.540259073Z [notice] 2026-09-21T18:45:32.540160Z nonode@nohost <0.580.0> aa3296f516 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T18:45:32.552677795Z [notice] 2026-09-21T18:45:32.552502Z nonode@nohost <0.580.0> 9ef8748389 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 12
-2026-09-21T18:45:32.553327680Z [notice] 2026-09-21T18:45:32.553214Z nonode@nohost <0.580.0> c4ade3d040 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel__lifecycle 404 ok 0
-2026-09-21T18:45:32.553862091Z [error] 2026-09-21T18:45:32.553802Z nonode@nohost <0.580.0> 568a9e1595 Request to create N=3 DB but only 1 node(s)
-2026-09-21T18:45:32.585250792Z [notice] 2026-09-21T18:45:32.585051Z nonode@nohost <0.580.0> 568a9e1595 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel__lifecycle 201 ok 32
-2026-09-21T18:45:32.598910840Z [notice] 2026-09-21T18:45:32.598781Z nonode@nohost <0.581.0> 3b7eda359a couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel__lifecycle/_security 200 ok 13
-2026-09-21T18:45:32.599701426Z [notice] 2026-09-21T18:45:32.599599Z nonode@nohost <0.580.0> 0e654db7db couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel__lifecycle/_all_docs?attachments=true&endkey=%22namespaces%2Fmetadata%2F%7F%22&include_docs=true&inclusive_end=false&limit=1001&startkey=%22namespaces%2Fmetadata%2F%22 200 ok 1
-2026-09-21T18:45:32.627795556Z [notice] 2026-09-21T18:45:32.627658Z nonode@nohost <0.580.0> 09f6fcbc8f couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 1
-2026-09-21T18:45:32.639963183Z [notice] 2026-09-21T18:45:32.639785Z nonode@nohost <0.580.0> efe7fe98ca couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 12
-2026-09-21T18:45:32.640765052Z [notice] 2026-09-21T18:45:32.640681Z nonode@nohost <0.580.0> d6c5d9913e couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_ 200 ok 1
-2026-09-21T18:45:32.654541356Z [notice] 2026-09-21T18:45:32.654384Z nonode@nohost <0.580.0> b47c9ce230 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/_security 200 ok 13
-2026-09-21T18:45:32.656345594Z [notice] 2026-09-21T18:45:32.656238Z nonode@nohost <0.580.0> f790c9c7d3 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin POST /defaultchannel_/_all_docs?include_docs=true 200 ok 2
-2026-09-21T18:45:32.671931849Z [notice] 2026-09-21T18:45:32.671735Z nonode@nohost <0.580.0> 59e0a8621b couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin POST /defaultchannel_/_bulk_docs 201 ok 15
-2026-09-21T18:45:32.672805544Z [notice] 2026-09-21T18:45:32.672689Z nonode@nohost <0.580.0> bd4f7058b8 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 1
-2026-09-21T18:45:32.684198731Z [notice] 2026-09-21T18:45:32.684061Z nonode@nohost <0.580.0> 88cd658869 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/statedb_savepoint 201 ok 11
-2026-09-21T18:45:32.698461747Z [notice] 2026-09-21T18:45:32.698315Z nonode@nohost <0.580.0> f305fd3b1e couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/CHANNEL_CONFIG_ENV_BYTES?attachments=true 200 ok 3
-2026-09-21T18:45:36.296057213Z [notice] 2026-09-21T18:45:36.295944Z nonode@nohost <0.1258.0> 24aa28c026 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:45:41.336880299Z [notice] 2026-09-21T18:45:41.336739Z nonode@nohost <0.1325.0> b82e1f52ce localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:45:46.374072366Z [notice] 2026-09-21T18:45:46.373948Z nonode@nohost <0.1423.0> 14cd82d560 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:45:51.423010118Z [notice] 2026-09-21T18:45:51.422883Z nonode@nohost <0.1492.0> e49b019e6c localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:45:56.466976899Z [notice] 2026-09-21T18:45:56.466848Z nonode@nohost <0.1599.0> 4d502459fd localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:01.504097153Z [notice] 2026-09-21T18:46:01.503956Z nonode@nohost <0.1666.0> cb798b88cc localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:06.542728211Z [notice] 2026-09-21T18:46:06.542614Z nonode@nohost <0.1764.0> a1cfcdacc0 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:11.577603381Z [notice] 2026-09-21T18:46:11.577501Z nonode@nohost <0.1857.0> 2bbb90efe1 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:46:16.618852233Z [notice] 2026-09-21T18:46:16.618714Z nonode@nohost <0.1929.0> 45155ff329 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:21.658787164Z [notice] 2026-09-21T18:46:21.658654Z nonode@nohost <0.2022.0> 0679f2855e localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:26.697126769Z [notice] 2026-09-21T18:46:26.696961Z nonode@nohost <0.2103.0> a0b612debe localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:46:31.742905172Z [notice] 2026-09-21T18:46:31.742788Z nonode@nohost <0.2196.0> 2bf74f44b4 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:46:36.783691363Z [notice] 2026-09-21T18:46:36.783575Z nonode@nohost <0.2268.0> 26f7b2c433 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:41.824601588Z [notice] 2026-09-21T18:46:41.824455Z nonode@nohost <0.2366.0> f91494052f localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:46:46.862945001Z [notice] 2026-09-21T18:46:46.862843Z nonode@nohost <0.2438.0> 9b6cb4cdd5 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:46:51.907666199Z [notice] 2026-09-21T18:46:51.907538Z nonode@nohost <0.2531.0> f9f9f8bf67 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:46:56.948703769Z [notice] 2026-09-21T18:46:56.948584Z nonode@nohost <0.2603.0> d86e33b673 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:01.990581778Z [notice] 2026-09-21T18:47:01.990472Z nonode@nohost <0.2696.0> 456708a8b0 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:07.034041737Z [notice] 2026-09-21T18:47:07.033908Z nonode@nohost <0.2768.0> 30f6241ddf localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:12.071911030Z [notice] 2026-09-21T18:47:12.071803Z nonode@nohost <0.2861.0> 5ae2faf623 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:17.112773153Z [notice] 2026-09-21T18:47:17.112650Z nonode@nohost <0.2934.0> f34d8eb8de localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:47:22.155463369Z [notice] 2026-09-21T18:47:22.155353Z nonode@nohost <0.3027.0> ad83d0b768 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:27.193646157Z [notice] 2026-09-21T18:47:27.193527Z nonode@nohost <0.3103.0> da315e40a9 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:32.235640037Z [notice] 2026-09-21T18:47:32.235521Z nonode@nohost <0.3196.0> 221e6eba7d localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:37.276724714Z [notice] 2026-09-21T18:47:37.276608Z nonode@nohost <0.3268.0> b1bb2fa3e6 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:47:42.319395374Z [notice] 2026-09-21T18:47:42.319230Z nonode@nohost <0.3361.0> c37042f5a4 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:47:47.360312239Z [notice] 2026-09-21T18:47:47.360193Z nonode@nohost <0.3433.0> 77ab0ba2d0 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:47:52.397152675Z [notice] 2026-09-21T18:47:52.397024Z nonode@nohost <0.3526.0> e53c7032b4 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:47:57.443543568Z [notice] 2026-09-21T18:47:57.443427Z nonode@nohost <0.3598.0> 083a7d8a2f localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:02.486848787Z [notice] 2026-09-21T18:48:02.486705Z nonode@nohost <0.3691.0> 1a7c9b79fe localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:07.531682065Z [notice] 2026-09-21T18:48:07.531566Z nonode@nohost <0.3763.0> aee2999b21 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:12.571176510Z [notice] 2026-09-21T18:48:12.571058Z nonode@nohost <0.3856.0> d8e370b7ec localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:17.614222800Z [notice] 2026-09-21T18:48:17.614106Z nonode@nohost <0.3949.0> 49e03073f5 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:22.658723884Z [notice] 2026-09-21T18:48:22.658623Z nonode@nohost <0.4028.0> 47fc0c822b localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:48:27.699476407Z [notice] 2026-09-21T18:48:27.699351Z nonode@nohost <0.4118.0> 0b90929e32 localhost:5984 127.0.0.1 admin GET / 200 ok 0
-2026-09-21T18:48:32.740855686Z [notice] 2026-09-21T18:48:32.740703Z nonode@nohost <0.4197.0> c3c6787901 localhost:5984 127.0.0.1 admin GET / 200 ok 1
-2026-09-21T18:48:37.782149058Z [notice] 2026-09-21T18:48:37.782018Z nonode@nohost <0.4283.0> 8c779e800b localhost:5984 127.0.0.1 admin GET / 200 ok 0
+[info] 2026-12-23T13:14:37.151274Z nonode@nohost <0.218.0> -------- Preflight check: Checking For Monsters
+
+[info] 2026-12-23T13:14:37.152870Z nonode@nohost <0.218.0> -------- Preflight check: Asserting Admin Account
+
+[info] 2026-12-23T13:14:37.155649Z nonode@nohost <0.218.0> -------- Apache CouchDB 3.5.2 is starting.
+
+[info] 2026-12-23T13:14:37.155700Z nonode@nohost <0.219.0> -------- Starting couch_sup
+[info] 2026-12-23T13:14:37.232779Z nonode@nohost <0.218.0> -------- Apache CouchDB has started. Time to relax.
+
+[info] 2026-12-23T13:14:37.239730Z nonode@nohost <0.312.0> -------- rexi_server : started servers
+[info] 2026-12-23T13:14:37.241021Z nonode@nohost <0.316.0> -------- rexi_buffer : started servers
+[warning] 2026-12-23T13:14:37.266160Z nonode@nohost <0.324.0> -------- creating missing database: _nodes
+[info] 2026-12-23T13:14:37.266252Z nonode@nohost <0.325.0> -------- open_result error {not_found,no_db_file} for _nodes
+[notice] 2026-12-23T13:14:37.316534Z nonode@nohost <0.118.0> -------- config: [admins] admin set to '****' for reason nil
+[warning] 2026-12-23T13:14:37.324562Z nonode@nohost <0.337.0> -------- creating missing database: _dbs
+[info] 2026-12-23T13:14:37.324666Z nonode@nohost <0.339.0> -------- open_result error {not_found,no_db_file} for _dbs
+[notice] 2026-12-23T13:14:37.352005Z nonode@nohost <0.360.0> -------- mem3_reshard start init()
+[notice] 2026-12-23T13:14:37.352067Z nonode@nohost <0.361.0> -------- mem3_reshard db monitor <0.361.0> starting
+[notice] 2026-12-23T13:14:37.353819Z nonode@nohost <0.360.0> -------- mem3_reshard starting reloading jobs
+[notice] 2026-12-23T13:14:37.353862Z nonode@nohost <0.360.0> -------- mem3_reshard finished reloading jobs
+[info] 2026-12-23T13:14:37.377689Z nonode@nohost <0.367.0> -------- Apache CouchDB has started. Time to relax.
+
+[info] 2026-12-23T13:14:37.377768Z nonode@nohost <0.367.0> -------- Apache CouchDB has started on http://any:5984/
+[notice] 2026-12-23T13:14:37.382135Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
+[error] 2026-12-23T13:14:37.382293Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[error] 2026-12-23T13:14:37.382531Z nonode@nohost emulator -------- Error in process <0.408.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[info] 2026-12-23T13:14:37.439479Z nonode@nohost <0.427.0> -------- couch_replicator_utils : loaded 150 os ca certificates
+[notice] 2026-12-23T13:14:37.461703Z nonode@nohost <0.450.0> -------- Missing system database _users
+[notice] 2026-12-23T13:14:41.465487Z nonode@nohost <0.118.0> -------- config: [couchdb] uuid set to 8bca1dafb7e66cd4ab0ab2bb65c0b082 for reason nil
+[notice] 2026-12-23T13:14:41.476109Z nonode@nohost <0.547.0> 3221ff1d52 localhost:5984 127.0.0.1 admin GET / 200 ok 145
+[notice] 2026-12-23T13:14:42.382675Z nonode@nohost <0.407.0> -------- chttpd_auth_cache changes listener died because the _users database does not exist. Create the database to silence this notice.
+[error] 2026-12-23T13:14:42.382911Z nonode@nohost emulator -------- Error in process <0.612.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[error] 2026-12-23T13:14:42.383047Z nonode@nohost emulator -------- Error in process <0.612.0> with exit value:
+{database_does_not_exist,[{mem3_shards,load_from_db,[<<"_users">>],[{file,"src/mem3_shards.erl"},{line,463}]},{mem3_shards,load_opts_from_disk,1,[{file,"src/mem3_shards.erl"},{line,436}]},{mem3,props,1,[{file,"src/mem3.erl"},{line,122}]},{mem3_shards,for_docid,3,[{file,"src/mem3_shards.erl"},{line,89}]},{fabric_doc_open,go,3,[{file,"src/fabric_doc_open.erl"},{line,38}]},{chttpd_auth_cache,ensure_auth_ddoc_exists,2,[{file,"src/chttpd_auth_cache.erl"},{line,210}]},{chttpd_auth_cache,listen_for_changes,1,[{file,"src/chttpd_auth_cache.erl"},{line,156}]}]}
+
+[notice] 2026-12-23T13:14:42.452077Z nonode@nohost <0.435.0> -------- Started replicator db changes listener <0.613.0>
+[notice] 2026-12-23T13:14:42.697909Z nonode@nohost <0.579.0> 00c4b8b9e2 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET / 200 ok 1
+[notice] 2026-12-23T13:14:42.702744Z nonode@nohost <0.579.0> e3558b5245 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_users 404 ok 4
+[error] 2026-12-23T13:14:42.713968Z nonode@nohost <0.579.0> 56761524d7 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:14:42.767273Z nonode@nohost <0.579.0> 56761524d7 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_users 201 ok 64
+[notice] 2026-12-23T13:14:42.776553Z nonode@nohost <0.579.0> 95601337ba couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_replicator 404 ok 9
+[error] 2026-12-23T13:14:42.781523Z nonode@nohost <0.579.0> 2f5c64443e Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:14:42.845340Z nonode@nohost <0.579.0> 2f5c64443e couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_replicator 201 ok 68
+[notice] 2026-12-23T13:14:42.885415Z nonode@nohost <0.580.0> 8ebb096a66 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /_replicator/_security 200 ok 39
+[notice] 2026-12-23T13:14:42.905567Z nonode@nohost <0.579.0> 6b80cef3ae couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /_all_dbs 200 ok 20
+[notice] 2026-12-23T13:14:42.908092Z nonode@nohost <0.579.0> f64c3e4d3a couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /fabric__internal 404 ok 2
+[error] 2026-12-23T13:14:42.910668Z nonode@nohost <0.579.0> 41f3ce4fa0 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:14:42.953122Z nonode@nohost <0.579.0> 41f3ce4fa0 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal 201 ok 45
+[notice] 2026-12-23T13:14:42.967353Z nonode@nohost <0.580.0> f0e14905ae couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal/_security 200 ok 13
+[notice] 2026-12-23T13:14:42.969206Z nonode@nohost <0.579.0> 2da3261af8 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /fabric__internal/dataformatVersion?attachments=true 404 ok 1
+[notice] 2026-12-23T13:14:42.986533Z nonode@nohost <0.579.0> d206fc9255 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /fabric__internal/dataformatVersion 201 ok 17
+[notice] 2026-12-23T13:14:46.519207Z nonode@nohost <0.760.0> 1adce3b8c5 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:14:51.556145Z nonode@nohost <0.894.0> bad65e76f5 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[info] 2026-12-23T13:14:52.240637Z nonode@nohost <0.312.0> -------- rexi_server : cluster stable
+[info] 2026-12-23T13:14:52.240708Z nonode@nohost <0.316.0> -------- rexi_buffer : cluster stable
+[notice] 2026-12-23T13:14:56.591135Z nonode@nohost <0.961.0> d17888f169 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:01.637855Z nonode@nohost <0.1059.0> a75399acbe localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:02.957875Z nonode@nohost <0.579.0> 8f550d942b couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_ 404 ok 1
+[error] 2026-12-23T13:15:02.959928Z nonode@nohost <0.579.0> b9062b3923 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:15:03.038052Z nonode@nohost <0.579.0> b9062b3923 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_ 201 ok 80
+[notice] 2026-12-23T13:15:03.045961Z nonode@nohost <0.580.0> fb42019dc7 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/_security 200 ok 7
+[notice] 2026-12-23T13:15:03.048060Z nonode@nohost <0.579.0> 1a42c0b304 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 2
+[notice] 2026-12-23T13:15:03.049714Z nonode@nohost <0.579.0> 76fb300b75 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 404 ok 1
+[notice] 2026-12-23T13:15:03.056107Z nonode@nohost <0.579.0> f0df56f5b2 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 6
+[notice] 2026-12-23T13:15:03.058600Z nonode@nohost <0.579.0> bc6417cc9f couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 2
+[notice] 2026-12-23T13:15:03.064957Z nonode@nohost <0.579.0> 71b7323cbb couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 6
+[notice] 2026-12-23T13:15:03.066813Z nonode@nohost <0.579.0> 667b8cf06c couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel__lifecycle 404 ok 1
+[error] 2026-12-23T13:15:03.068783Z nonode@nohost <0.579.0> 3e52c369e1 Request to create N=3 DB but only 1 node(s)
+[notice] 2026-12-23T13:15:03.089272Z nonode@nohost <0.579.0> 3e52c369e1 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel__lifecycle 201 ok 22
+[notice] 2026-12-23T13:15:03.098521Z nonode@nohost <0.580.0> 5a60c3e3d3 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel__lifecycle/_security 200 ok 9
+[notice] 2026-12-23T13:15:03.100702Z nonode@nohost <0.579.0> b0bb396b8a couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel__lifecycle/_all_docs?attachments=true&endkey=%22namespaces%2Fmetadata%2F%7F%22&include_docs=true&inclusive_end=false&limit=1001&startkey=%22namespaces%2Fmetadata%2F%22 200 ok 2
+[notice] 2026-12-23T13:15:03.114715Z nonode@nohost <0.579.0> cab4f18159 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/channel_metadata?attachments=true 200 ok 2
+[notice] 2026-12-23T13:15:03.121106Z nonode@nohost <0.579.0> 6f133b3ba5 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/channel_metadata 201 ok 6
+[notice] 2026-12-23T13:15:03.123006Z nonode@nohost <0.579.0> 89fde706cc couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_ 200 ok 2
+[notice] 2026-12-23T13:15:03.177840Z nonode@nohost <0.579.0> 5857cf0cda couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/_security 200 ok 54
+[notice] 2026-12-23T13:15:03.182000Z nonode@nohost <0.579.0> 06617b3602 couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin POST /defaultchannel_/_all_docs?include_docs=true 200 ok 4
+[notice] 2026-12-23T13:15:03.191960Z nonode@nohost <0.579.0> 7857351b2c couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin POST /defaultchannel_/_bulk_docs 201 ok 9
+[notice] 2026-12-23T13:15:03.193955Z nonode@nohost <0.579.0> 3b6c08ce1c couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/statedb_savepoint?attachments=true 404 ok 1
+[notice] 2026-12-23T13:15:03.200590Z nonode@nohost <0.579.0> 098dbcc90a couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin PUT /defaultchannel_/statedb_savepoint 201 ok 6
+[notice] 2026-12-23T13:15:03.212279Z nonode@nohost <0.579.0> 9579ae6b6f couchdb.peer0.org5.fno-s2.com:5984 172.19.0.30 admin GET /defaultchannel_/CHANNEL_CONFIG_ENV_BYTES?attachments=true 200 ok 6
+[notice] 2026-12-23T13:15:06.677326Z nonode@nohost <0.1328.0> 672f7f5c3e localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:11.737696Z nonode@nohost <0.1426.0> bda8152ea7 localhost:5984 127.0.0.1 admin GET / 200 ok 3
+[notice] 2026-12-23T13:15:16.785929Z nonode@nohost <0.1495.0> 7cfc1a35a2 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:15:21.830614Z nonode@nohost <0.1602.0> b4994ddbd5 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:15:26.860981Z nonode@nohost <0.1669.0> fabf4c5543 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:31.897998Z nonode@nohost <0.1767.0> 487fffc2dd localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:36.938000Z nonode@nohost <0.1834.0> d5ce0dcee1 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:15:41.977426Z nonode@nohost <0.1932.0> e231f8484e localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:47.016429Z nonode@nohost <0.2000.0> 8cbf897f81 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:52.055027Z nonode@nohost <0.2106.0> 6480e8d43b localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:15:57.084563Z nonode@nohost <0.2173.0> 524cb2a169 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:02.130452Z nonode@nohost <0.2271.0> ffe73e193a localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:16:07.204847Z nonode@nohost <0.2338.0> e555f92450 localhost:5984 127.0.0.1 admin GET / 200 ok 32
+[notice] 2026-12-23T13:16:12.255236Z nonode@nohost <0.2441.0> 7c1dfc5bd7 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:17.319839Z nonode@nohost <0.2508.0> 8e67357693 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:16:22.353203Z nonode@nohost <0.2606.0> 4a831de6ee localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:27.390918Z nonode@nohost <0.2673.0> 39f8f20abe localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:16:32.428637Z nonode@nohost <0.2771.0> 47add2e50f localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:37.470221Z nonode@nohost <0.2859.0> 46d0b8fcda localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:42.507561Z nonode@nohost <0.2937.0> f6b36b3066 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:47.545970Z nonode@nohost <0.3025.0> c61fdd8ab6 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:52.574965Z nonode@nohost <0.3106.0> 79f4b10c15 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:16:57.613174Z nonode@nohost <0.3194.0> a671945951 localhost:5984 127.0.0.1 admin GET / 200 ok 2
+[notice] 2026-12-23T13:17:02.653757Z nonode@nohost <0.3271.0> 63ad929d1e localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:17:07.694125Z nonode@nohost <0.3359.0> 37c0b8be57 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:17:12.743288Z nonode@nohost <0.3436.0> 3c399e2633 localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:17:17.784830Z nonode@nohost <0.3524.0> 2d979fb39d localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:17:22.815719Z nonode@nohost <0.3601.0> 7435b7f71c localhost:5984 127.0.0.1 admin GET / 200 ok 1
+[notice] 2026-12-23T13:17:27.854496Z nonode@nohost <0.3689.0> 19c7a40ce6 localhost:5984 127.0.0.1 admin GET / 200 ok 1
